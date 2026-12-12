@@ -1,7 +1,7 @@
 # 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
 # 原订阅 36 个节点，去除重复 0 个，保留 36 个
 # 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 20:35 北京时间
-# 含「自动测速」分组（url-test 自动避开不通节点），「手动选择」默认选自动测速
+# 含「自动测速」分组（url-test 自动避开不通节点），「手动选择」默认选自动测速；39 条分流规则
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -350,120 +350,126 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
 proxy-groups:
-  - name: AUTO
-    type: url-test
-    include-all: true
-    url: https://www.gstatic.com/generate_204
-    interval: 300
-  - name: PROXY
-    type: select
-    include-all: true
-    proxies:
-      - AUTO
-      - DIRECT
-  - name: AI
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: YouTube
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: Netflix
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: Telegram
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: Streaming
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: Gaming
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: GitHub
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
-  - name: Apple
-    type: select
-    include-all: true
-    proxies:
-      - DIRECT
-      - PROXY
-  - name: Microsoft
-    type: select
-    include-all: true
-    proxies:
-      - DIRECT
-      - PROXY
-  - name: Bilibili
-    type: select
-    include-all: true
-    proxies:
-      - DIRECT
-      - PROXY
-  - name: Google FCM
-    type: select
-    include-all: true
-    proxies:
-      - PROXY
-      - DIRECT
+- name: 自动测速
+  type: url-test
+  proxies:
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 手动选择
+  type: select
+  proxies:
+  - 自动测速
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
+  - DIRECT
 rules:
-  - GEOIP,private,DIRECT,no-resolve
-  - GEOSITE,private,DIRECT
-  - GEOSITE,category-ai-!cn,AI
-  - GEOSITE,youtube,YouTube
-  - GEOSITE,netflix,Netflix
-  - GEOIP,netflix,Netflix,no-resolve
-  - GEOSITE,telegram,Telegram
-  - GEOIP,telegram,Telegram,no-resolve
-  - GEOSITE,disney,Streaming
-  - GEOSITE,hbo,Streaming
-  - GEOSITE,spotify,Streaming
-  - GEOSITE,tiktok,Streaming
-  - GEOSITE,twitch,Streaming
-  - GEOSITE,primevideo,Streaming
-  - GEOSITE,bahamut,Streaming
-  - GEOSITE,biliintl,Streaming
-  - GEOSITE,dazn,Streaming
-  - GEOSITE,hulu,Streaming
-  - GEOSITE,abema,Streaming
-  - GEOSITE,bbc,Streaming
-  - GEOSITE,dmm,Streaming
-  - GEOSITE,niconico,Streaming
-  - GEOSITE,viu,Streaming
-  - GEOSITE,soundcloud,Streaming
-  - GEOSITE,discoveryplus,Streaming
-  - GEOSITE,epicgames,Gaming
-  - GEOSITE,origin,Gaming
-  - GEOSITE,sony,Gaming
-  - GEOSITE,nintendo,Gaming
-  - GEOSITE,steam,Gaming
-  - GEOSITE,github,GitHub
-  - GEOSITE,apple,Apple
-  - GEOSITE,microsoft,Microsoft
-  - GEOSITE,bilibili,Bilibili
-  - GEOSITE,googlefcm,Google FCM
-  - GEOSITE,geolocation-!cn,PROXY
-  - GEOSITE,cn,DIRECT
-  - GEOIP,CN,DIRECT
-  - MATCH,PROXY
+- GEOIP,private,DIRECT,no-resolve
+- GEOSITE,private,DIRECT
+- GEOSITE,category-ai-!cn,手动选择
+- GEOSITE,youtube,手动选择
+- GEOSITE,netflix,手动选择
+- GEOIP,netflix,手动选择,no-resolve
+- GEOSITE,telegram,手动选择
+- GEOIP,telegram,手动选择,no-resolve
+- GEOSITE,disney,手动选择
+- GEOSITE,hbo,手动选择
+- GEOSITE,spotify,手动选择
+- GEOSITE,tiktok,手动选择
+- GEOSITE,twitch,手动选择
+- GEOSITE,primevideo,手动选择
+- GEOSITE,bahamut,手动选择
+- GEOSITE,biliintl,手动选择
+- GEOSITE,dazn,手动选择
+- GEOSITE,hulu,手动选择
+- GEOSITE,abema,手动选择
+- GEOSITE,bbc,手动选择
+- GEOSITE,dmm,手动选择
+- GEOSITE,niconico,手动选择
+- GEOSITE,viu,手动选择
+- GEOSITE,soundcloud,手动选择
+- GEOSITE,discoveryplus,手动选择
+- GEOSITE,epicgames,手动选择
+- GEOSITE,origin,手动选择
+- GEOSITE,sony,手动选择
+- GEOSITE,nintendo,手动选择
+- GEOSITE,steam,手动选择
+- GEOSITE,github,手动选择
+- GEOSITE,apple,DIRECT
+- GEOSITE,microsoft,DIRECT
+- GEOSITE,bilibili,DIRECT
+- GEOSITE,googlefcm,手动选择
+- GEOSITE,geolocation-!cn,手动选择
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT
+- MATCH,手动选择

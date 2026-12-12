@@ -1,6 +1,6 @@
 # 免费节点（已去除重复节点）· 来源：ripaojiedian · freenode
-# 原订阅 18 个节点，去除重复 0 个，保留 18 个
-# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；生成时间 2026-12-12 21:54（北京时间）
+# 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 18 个，保留 16 个（台湾4、香港3、日本4、韩国1、美国4），剔除其他地区 2 个、识别不出地区 0 个
+# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；更新时间 2026-12-12 22:11（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -230,31 +230,6 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇸🇬 新加坡|@ripaojiedian
-  server: 107.149.188.172
-  port: 443
-  type: vless
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 新加坡2|@ripaojiedian
-  server: 13.214.136.57
-  port: 50000
-  type: hysteria2
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  auth: WYkP20f6ry2XbFsvQV1T4PPR
-  sni: sg-transit-2.nebulacloud.win
-  skip-cert-verify: true
-  udp: true
 - name: 🇰🇷 韩国|@ripaojiedian
   server: 107.149.126.52
   port: 443
@@ -290,8 +265,6 @@ proxy-groups:
   - 🇺🇸 美国2|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇯🇵 日本2|@ripaojiedian
-  - 🇸🇬 新加坡|@ripaojiedian
-  - 🇸🇬 新加坡2|@ripaojiedian
   - 🇰🇷 韩国|@ripaojiedian
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -315,8 +288,6 @@ proxy-groups:
   - 🇺🇸 美国2|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇯🇵 日本2|@ripaojiedian
-  - 🇸🇬 新加坡|@ripaojiedian
-  - 🇸🇬 新加坡2|@ripaojiedian
   - 🇰🇷 韩国|@ripaojiedian
   - DIRECT
 rules:

@@ -1,6 +1,6 @@
 # 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
-# 原订阅 36 个节点，去除重复 0 个，保留 36 个
-# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；生成时间 2026-12-12 21:54（北京时间）
+# 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 36 个，保留 11 个（台湾0、香港0、日本6、韩国0、美国5），剔除其他地区 11 个、识别不出地区 14 个
+# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；更新时间 2026-12-12 22:11（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -62,13 +62,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
-  server: 202.50.253.63
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
   server: 199.127.152.69
   port: 8388
@@ -82,55 +75,6 @@ proxies:
   type: http
   tls: true
   skip-cert-verify: true
-- name: 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
-  server: 202.50.253.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
-  server: 202.50.253.36
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [476.7ms +/-2ms] 🇮🇹
-  server: 202.50.253.90
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [482.6ms +/-1ms] 🇮🇹
-  server: 202.50.253.81
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [487.9ms +/-1ms] 🇮🇹
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
-  server: 202.50.253.45
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇯🇵 [546.6ms +/-1ms] vless-2097913302
   server: 139.162.91.235
   port: 443
@@ -169,13 +113,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇮🇹 [513.9ms +/-2ms] 🇮🇹
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇯🇵 [552.8ms +/-4ms] vless-2041509420
   server: 139.162.91.137
   port: 443
@@ -195,51 +132,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '[496.6ms +/-5ms] DK_speednode_0005'
-  server: 158.173.154.4
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[504.5ms +/-7ms] DK_speednode_0004'
-  server: 158.173.154.1
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[559.0ms +/-4ms] GB_speednode_0008'
-  server: 212.102.63.31
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇹 [480.7ms +/-3ms] 🇮🇹
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[504.6ms +/-12ms] NL_speednode_0019'
-  server: 84.17.47.149
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[523.8ms +/-1ms] NL_speednode_0015'
-  server: 84.17.47.148
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: '[526.9ms +/-0ms] DK_speednode_0006'
-  server: 158.173.154.5
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
   server: 103.115.18.178
   port: 8388
@@ -266,52 +158,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '[546.4ms +/-10ms] NL_speednode_0018'
-  server: 84.17.47.147
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: '[590.2ms +/-11ms] BE_speednode_0001'
-  server: 146.70.123.98
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[609.4ms +/-8ms] NL_speednode_0014'
-  server: 149.36.51.129
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[550.7ms +/-20ms] NL_speednode_0022'
-  server: 84.17.47.124
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[602.8ms +/-1ms] NL_speednode_0016'
-  server: 84.17.47.125
-  port: 9002
-  type: http
-  username: 'null'
-  password: 'null'
-  tls: true
-  skip-cert-verify: true
-- name: '[662.4ms +/-4ms] DE_speednode_0003'
-  server: 149.36.50.1
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: '[661.4ms +/-3ms] BR_speednode_0002'
-  server: 152.233.16.174
-  port: 9443
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇯🇵 [590.9ms +/-112ms] vless-2050889348
   server: 139.162.91.247
   port: 443
@@ -331,23 +177,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '[678.9ms +/-1ms] FR_speednode_0007'
-  server: 87.98.174.157
-  port: 6103
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 🇳🇱 [586.6ms +/-3ms] vless-2149396359
-  server: 165.231.104.218
-  port: 8443
-  type: vless
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api-v2.adhara.gripe
-  skip-cert-verify: true
-  client-fingerprint: chrome
 proxy-groups:
 - name: 自动测速
   type: url-test
@@ -355,39 +184,14 @@ proxy-groups:
   - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
   - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
   - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
-  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
   - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
   - '[255.8ms +/-2ms] US_speednode_0027'
-  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
-  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
-  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
-  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
-  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
-  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
-  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
   - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
   - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
-  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
   - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
-  - '[496.6ms +/-5ms] DK_speednode_0005'
-  - '[504.5ms +/-7ms] DK_speednode_0004'
-  - '[559.0ms +/-4ms] GB_speednode_0008'
-  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
-  - '[504.6ms +/-12ms] NL_speednode_0019'
-  - '[523.8ms +/-1ms] NL_speednode_0015'
-  - '[526.9ms +/-0ms] DK_speednode_0006'
   - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
   - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
-  - '[546.4ms +/-10ms] NL_speednode_0018'
-  - '[590.2ms +/-11ms] BE_speednode_0001'
-  - '[609.4ms +/-8ms] NL_speednode_0014'
-  - '[550.7ms +/-20ms] NL_speednode_0022'
-  - '[602.8ms +/-1ms] NL_speednode_0016'
-  - '[662.4ms +/-4ms] DE_speednode_0003'
-  - '[661.4ms +/-3ms] BR_speednode_0002'
   - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
-  - '[678.9ms +/-1ms] FR_speednode_0007'
-  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -398,39 +202,14 @@ proxy-groups:
   - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
   - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
   - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
-  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
   - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
   - '[255.8ms +/-2ms] US_speednode_0027'
-  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
-  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
-  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
-  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
-  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
-  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
-  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
   - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
   - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
-  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
   - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
-  - '[496.6ms +/-5ms] DK_speednode_0005'
-  - '[504.5ms +/-7ms] DK_speednode_0004'
-  - '[559.0ms +/-4ms] GB_speednode_0008'
-  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
-  - '[504.6ms +/-12ms] NL_speednode_0019'
-  - '[523.8ms +/-1ms] NL_speednode_0015'
-  - '[526.9ms +/-0ms] DK_speednode_0006'
   - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
   - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
-  - '[546.4ms +/-10ms] NL_speednode_0018'
-  - '[590.2ms +/-11ms] BE_speednode_0001'
-  - '[609.4ms +/-8ms] NL_speednode_0014'
-  - '[550.7ms +/-20ms] NL_speednode_0022'
-  - '[602.8ms +/-1ms] NL_speednode_0016'
-  - '[662.4ms +/-4ms] DE_speednode_0003'
-  - '[661.4ms +/-3ms] BR_speednode_0002'
   - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
-  - '[678.9ms +/-1ms] FR_speednode_0007'
-  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
   - DIRECT
 rules:
 - GEOIP,private,DIRECT,no-resolve

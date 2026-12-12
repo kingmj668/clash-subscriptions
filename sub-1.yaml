@@ -1,17 +1,10 @@
 # 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
 # 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 36 个，保留 11 个（台湾0、香港0、日本6、韩国0、美国5），剔除其他地区 11 个、识别不出地区 14 个
-# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 40 条分流规则（geodata 自动更新+广告拦截）；更新时间 2026-12-12 22:11（北京时间）
+# 去重口径：同一 server+port+协议只保留第一个；纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；更新时间 2026-12-12 22:11（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
-geodata-mode: true
-geo-auto-update: true
-geo-update-interval: 24
-geox-url:
-  geoip: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
-  geosite: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
-  mmdb: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
 proxies:
 - name: 🇺🇸 [427.1ms +/-9ms] vless-2085040240
   server: 172.235.51.71
@@ -184,78 +177,3 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-proxy-groups:
-- name: 自动测速
-  type: url-test
-  proxies:
-  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
-  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
-  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
-  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
-  - '[255.8ms +/-2ms] US_speednode_0027'
-  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
-  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
-  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
-  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
-  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
-  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-- name: 手动选择
-  type: select
-  proxies:
-  - 自动测速
-  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
-  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
-  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
-  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
-  - '[255.8ms +/-2ms] US_speednode_0027'
-  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
-  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
-  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
-  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
-  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
-  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
-  - DIRECT
-rules:
-- GEOIP,private,DIRECT,no-resolve
-- GEOSITE,private,DIRECT
-- GEOSITE,cn,DIRECT
-- GEOSITE,category-ads-all,REJECT
-- GEOSITE,category-ai-!cn,手动选择
-- GEOSITE,youtube,手动选择
-- GEOSITE,netflix,手动选择
-- GEOIP,netflix,手动选择,no-resolve
-- GEOSITE,telegram,手动选择
-- GEOIP,telegram,手动选择,no-resolve
-- GEOSITE,disney,手动选择
-- GEOSITE,hbo,手动选择
-- GEOSITE,spotify,手动选择
-- GEOSITE,tiktok,手动选择
-- GEOSITE,twitch,手动选择
-- GEOSITE,primevideo,手动选择
-- GEOSITE,bahamut,手动选择
-- GEOSITE,biliintl,手动选择
-- GEOSITE,dazn,手动选择
-- GEOSITE,hulu,手动选择
-- GEOSITE,abema,手动选择
-- GEOSITE,bbc,手动选择
-- GEOSITE,dmm,手动选择
-- GEOSITE,niconico,手动选择
-- GEOSITE,viu,手动选择
-- GEOSITE,soundcloud,手动选择
-- GEOSITE,discoveryplus,手动选择
-- GEOSITE,epicgames,手动选择
-- GEOSITE,origin,手动选择
-- GEOSITE,sony,手动选择
-- GEOSITE,nintendo,手动选择
-- GEOSITE,steam,手动选择
-- GEOSITE,github,手动选择
-- GEOSITE,apple,DIRECT
-- GEOSITE,microsoft,DIRECT
-- GEOSITE,bilibili,DIRECT
-- GEOSITE,googlefcm,手动选择
-- GEOSITE,geolocation-!cn,手动选择
-- GEOIP,CN,DIRECT,no-resolve
-- MATCH,手动选择

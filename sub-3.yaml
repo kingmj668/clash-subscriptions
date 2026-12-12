@@ -1,17 +1,10 @@
 # 免费节点（已去除重复节点）· 来源：735754647 · 今日生成版
 # 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 41 个，保留 8 个（台湾1、香港1、日本0、韩国0、美国6），剔除其他地区 33 个、识别不出地区 0 个
-# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 40 条分流规则（geodata 自动更新+广告拦截）；更新时间 2026-12-12 22:11（北京时间）
+# 去重口径：同一 server+port+协议只保留第一个；纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；更新时间 2026-12-12 22:11（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
-geodata-mode: true
-geo-auto-update: true
-geo-update-interval: 24
-geox-url:
-  geoip: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
-  geosite: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
-  mmdb: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
 proxies:
 - type: anytls
   name: 🇹🇼 中国台湾 | ANYTLS | 001
@@ -128,72 +121,3 @@ proxies:
   xhttp-opts:
     path: /wL6e7TsmFZmCYG2U
     mode: auto
-proxy-groups:
-- name: 自动测速
-  type: url-test
-  proxies:
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇺🇸 美国 | VLESS | 008
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-- name: 手动选择
-  type: select
-  proxies:
-  - 自动测速
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇺🇸 美国 | VLESS | 008
-  - DIRECT
-rules:
-- GEOIP,private,DIRECT,no-resolve
-- GEOSITE,private,DIRECT
-- GEOSITE,cn,DIRECT
-- GEOSITE,category-ads-all,REJECT
-- GEOSITE,category-ai-!cn,手动选择
-- GEOSITE,youtube,手动选择
-- GEOSITE,netflix,手动选择
-- GEOIP,netflix,手动选择,no-resolve
-- GEOSITE,telegram,手动选择
-- GEOIP,telegram,手动选择,no-resolve
-- GEOSITE,disney,手动选择
-- GEOSITE,hbo,手动选择
-- GEOSITE,spotify,手动选择
-- GEOSITE,tiktok,手动选择
-- GEOSITE,twitch,手动选择
-- GEOSITE,primevideo,手动选择
-- GEOSITE,bahamut,手动选择
-- GEOSITE,biliintl,手动选择
-- GEOSITE,dazn,手动选择
-- GEOSITE,hulu,手动选择
-- GEOSITE,abema,手动选择
-- GEOSITE,bbc,手动选择
-- GEOSITE,dmm,手动选择
-- GEOSITE,niconico,手动选择
-- GEOSITE,viu,手动选择
-- GEOSITE,soundcloud,手动选择
-- GEOSITE,discoveryplus,手动选择
-- GEOSITE,epicgames,手动选择
-- GEOSITE,origin,手动选择
-- GEOSITE,sony,手动选择
-- GEOSITE,nintendo,手动选择
-- GEOSITE,steam,手动选择
-- GEOSITE,github,手动选择
-- GEOSITE,apple,DIRECT
-- GEOSITE,microsoft,DIRECT
-- GEOSITE,bilibili,DIRECT
-- GEOSITE,googlefcm,手动选择
-- GEOSITE,geolocation-!cn,手动选择
-- GEOIP,CN,DIRECT,no-resolve
-- MATCH,手动选择

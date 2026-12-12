@@ -1,0 +1,394 @@
+# 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
+# 原订阅 36 个节点，去除重复 0 个，保留 36 个
+# 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 18:40 北京时间
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  server: 172.235.51.71
+  port: 443
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers: {}
+- name: 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  server: 172.233.129.172
+  port: 443
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  server: 172.235.32.253
+  port: 443
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  server: 199.127.152.69
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: sJFGoLR6iAbtC08B
+  udp: true
+- name: '[255.8ms +/-2ms] US_speednode_0027'
+  server: 172.64.69.89
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  server: 139.162.91.235
+  port: 443
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  server: 45.63.127.213
+  port: 443
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  server: 139.162.91.137
+  port: 443
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[496.6ms +/-5ms] DK_speednode_0005'
+  server: 158.173.154.4
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[504.5ms +/-7ms] DK_speednode_0004'
+  server: 158.173.154.1
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[559.0ms +/-4ms] GB_speednode_0008'
+  server: 212.102.63.31
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[504.6ms +/-12ms] NL_speednode_0019'
+  server: 84.17.47.149
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[523.8ms +/-1ms] NL_speednode_0015'
+  server: 84.17.47.148
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[526.9ms +/-0ms] DK_speednode_0006'
+  server: 158.173.154.5
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  server: 103.115.18.178
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: VMCcuRGQhsEH3Btw
+  udp: true
+- name: 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  server: 139.162.91.209
+  port: 443
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[546.4ms +/-10ms] NL_speednode_0018'
+  server: 84.17.47.147
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[590.2ms +/-11ms] BE_speednode_0001'
+  server: 146.70.123.98
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[609.4ms +/-8ms] NL_speednode_0014'
+  server: 149.36.51.129
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[550.7ms +/-20ms] NL_speednode_0022'
+  server: 84.17.47.124
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[602.8ms +/-1ms] NL_speednode_0016'
+  server: 84.17.47.125
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[662.4ms +/-4ms] DE_speednode_0003'
+  server: 149.36.50.1
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[661.4ms +/-3ms] BR_speednode_0002'
+  server: 152.233.16.174
+  port: 9443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  server: 139.162.91.247
+  port: 443
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[678.9ms +/-1ms] FR_speednode_0007'
+  server: 87.98.174.157
+  port: 6103
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 [586.6ms +/-3ms] vless-2149396359
+  server: 165.231.104.218
+  port: 8443
+  type: vless
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v2.adhara.gripe
+  skip-cert-verify: true
+  client-fingerprint: chrome
+proxy-groups:
+- name: 手动选择
+  type: select
+  proxies:
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,手动选择

@@ -1,0 +1,703 @@
+# 免费节点（已去除重复节点）· 来源：735754647 · 今日生成版
+# 原订阅 63 个节点，去除重复 10 个，保留 53 个
+# 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 18:40 北京时间
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇳 未知地区 | SS | 001
+  type: ss
+  server: 199.127.152.69
+  port: 8388
+  cipher: aes-256-gcm
+  password: sJFGoLR6iAbtC08B
+  udp: true
+- name: 🇮🇹 意大利 | SS | 001
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | SS | 002
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇳 未知地区 | SS | 002
+  type: ss
+  server: 194.87.41.84
+  port: 8388
+  cipher: aes-256-gcm
+  password: MpM6Z3u1zVnFjl6h
+  udp: true
+- name: 🇮🇹 意大利 | SS | 003
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | SS | 004
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 | SS | 005
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇳 未知地区 | VLESS | 001
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v2.adhara.gripe
+  client-fingerprint: chrome
+- name: 🇺🇳 未知地区 | SS | 003
+  type: ss
+  server: 212.192.12.120
+  port: 8388
+  cipher: aes-256-gcm
+  password: zSunMiUr7ietj7Fr
+  udp: true
+- type: anytls
+  name: 🇹🇼 中国台湾 | ANYTLS | 001
+  server: vv.woyaosongwaimai.top
+  port: 55005
+  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
+  tls: true
+  servername: tw2.jueduibupao.top
+  sni: tw2.jueduibupao.top
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 | VLESS | 001
+  type: vless
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- name: 🇺🇳 未知地区 | VLESS | 002
+  type: vless
+  server: 201.24.125.191
+  port: 25570
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kookas.fi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  network: raw
+- name: 🇺🇳 未知地区 | VLESS | 003
+  type: vless
+  server: cobblestone.merlano.monster
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  udp: true
+  tls: true
+  servername: cobblestone.merlano.monster
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- name: 🇨🇭 瑞士 | VLESS | 001
+  type: vless
+  server: e3b2d8x.ch1.h1clayd.click
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  servername: e3b2d8x.ch1.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+    short-id: c898929c408fec52
+  network: xhttp
+  xhttp-opts:
+    path: /958588e311e6
+    mode: auto
+- name: 🇺🇳 未知地区 | VLESS | 004
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- name: 🇪🇸 西班牙 | VLESS | 001
+  type: vless
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- name: 🇺🇳 未知地区 | VLESS | 005
+  type: vless
+  server: 45.132.178.173
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: ger10.starmy.store
+  client-fingerprint: edge
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 3e8477a53e7269ba
+- name: 🇺🇳 未知地区 | VLESS | 007
+  server: assets.lvregina.top
+  port: 443
+  type: vless
+  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
+  tls: true
+  servername: assets.lvregina.top
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /static/c2d9821bac0bfc60
+    host: assets.lvregina.top
+    mode: packet-up
+  udp: true
+- name: 🇮🇹 意大利 | SS | 006
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 001
+  type: vless
+  server: y3.fi-9.ccwu.cc
+  port: 443
+  uuid: fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
+  udp: true
+  tls: true
+  servername: y3.fi-9.ccwu.cc
+  alpn:
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /dK5FukwNXPIPd765gvIo
+    mode: auto
+- name: 🇺🇳 未知地区 | VLESS | 008
+  type: vless
+  server: t7.20260926-1x.ccwu.cc
+  port: 443
+  uuid: fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
+  udp: true
+  tls: true
+  servername: t7.20260926-1x.ccwu.cc
+  alpn:
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /RP1bR4aR7PwrQurkOP2EK1R
+    mode: auto
+- name: 🇯🇵 日本 | VLESS | 001
+  type: vless
+  server: 202.144.192.76
+  port: 13779
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
+  udp: true
+  tls: true
+  servername: tesla.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
+    short-id: af1bdd293097b664
+  network: raw
+- name: 🇸🇪 瑞典 | VLESS | 001
+  server: 48.102.143.203
+  port: 4443
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  tls: true
+  reality-opts:
+    public-key: DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo
+    short-id: a1b2c3d4e5f602
+  servername: www.oxaeprivett.online
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: www.oxaeprivett.online
+    mode: auto
+  udp: true
+- name: 🇺🇳 未知地区 | VMESS | 001
+  type: vmess
+  server: 83.147.19.242
+  port: 8448
+  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    path: /xray/vmess
+    headers:
+      Host: google.com
+- name: 🇺🇳 未知地区 | VLESS | 009
+  type: vless
+  server: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  port: 443
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  udp: true
+  tls: true
+  servername: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  alpn:
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /wL6e7TsmFZmCYG2U
+    mode: auto
+- name: 🇪🇪 爱沙尼亚 | VLESS | 001
+  type: vless
+  server: 79.182.72.1
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- name: 🇺🇳 未知地区 | SS | 004
+  type: ss
+  server: 8.216.17.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇺🇳 未知地区 | VLESS | 011
+  type: vless
+  server: t0.20260926-1x.ccwu.cc
+  port: 443
+  uuid: fa18c8eb-32f1-474f-9b36-8f8e928a3e8c
+  udp: true
+  tls: true
+  servername: t0.20260926-1x.ccwu.cc
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  network: xhttp
+  xhttp-opts:
+    path: /jj2L2K9rNUDflmqad
+    mode: auto
+- name: 🇳🇱 荷兰 | VLESS | 002
+  type: vless
+  server: bd09cbr.nl10.hopnode.icu
+  port: 25360
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k
+    short-id: 4a32765e4de4cfc9
+- name: 🇪🇸 西班牙 | SS | 001
+  type: ss
+  server: 194.87.23.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: F5nlhAUViBoxeX43
+  udp: true
+- name: 🇮🇹 意大利 | SS | 007
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇳 未知地区 | VLESS | 012
+  type: vless
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- name: 🇺🇸 美国 | VLESS | 002
+  server: u5.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u5.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u5.iran.kz.ci
+    mode: auto
+  udp: true
+- name: 🇮🇹 意大利 | SS | 008
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇳 未知地区 | VLESS | 013
+  type: vless
+  server: 13.141.36.136
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: ios
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  network: xhttp
+  xhttp-opts:
+    path: /0616f2d729aa
+    mode: auto
+- name: 🇳🇱 荷兰 | VLESS | 003
+  type: vless
+  server: ntl.vmagnum.win
+  port: 8443
+  uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.adhara.gripe
+  client-fingerprint: firefox
+  alpn:
+  - h2
+- name: 🇵🇱 波兰 | VLESS | 001
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+    short-id: ''
+- name: 🇺🇳 未知地区 | VLESS | 014
+  type: vless
+  server: 176.108.255.7
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: kz2.nfnpx.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ
+    short-id: c47eebaddf019503
+- name: 🇸🇪 瑞典 | VLESS | 002
+  type: vless
+  server: 48.102.143.203
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.oxaeprivett.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
+    short-id: a1b2c3d4e5f601
+- name: 🇮🇹 意大利 | SS | 009
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 004
+  server: u2.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u2.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u2.iran.kz.ci
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 005
+  server: u0.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u0.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u0.iran.kz.ci
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 006
+  type: vless
+  server: ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  port: 443
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  udp: true
+  tls: true
+  servername: ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
+  alpn:
+  - h3
+  network: xhttp
+  xhttp-opts:
+    path: /wL6e7TsmFZmCYG2U
+    mode: auto
+- name: 🇺🇳 未知地区 | VLESS | 015
+  type: vless
+  server: 196.240.6.120
+  port: 443
+  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
+  udp: true
+  tls: true
+  servername: 20be5387.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts: {}
+- name: 🇳🇱 荷兰 | VLESS | 004
+  type: vless
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+- name: 🇪🇸 西班牙 | VLESS | 003
+  type: vless
+  server: 169.40.37.218
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- name: 🇺🇸 美国 | VLESS | 008
+  type: vless
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+- name: 🇺🇳 未知地区 | VLESS | 016
+  server: ru-nltw1.wemakecode.ru
+  port: 443
+  type: vless
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  tls: true
+  servername: ru-nltw1.wemakecode.ru
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /api/v2/nl-xhttp/
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 009
+  server: k5.huangshang.hidns.co
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: k5.huangshang.hidns.co
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: k5.huangshang.hidns.co
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 010
+  server: u3.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u3.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u3.iran.kz.ci
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | VLESS | 011
+  type: vless
+  server: bb.1111-08.ccwu.cc
+  port: 443
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  udp: true
+  tls: true
+  servername: bb.1111-08.ccwu.cc
+  client-fingerprint: android
+  alpn:
+  - http/1.1
+  network: xhttp
+  xhttp-opts:
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+    mode: auto
+- type: vless
+  name: 🇩🇪 德国 | VLESS | 002
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  sni: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: 🇺🇸 美国 | VLESS | 012
+  type: vless
+  server: cdn-usa.peregrine-sub.net
+  port: 25323
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cdn-usa.peregrine-sub.net
+  client-fingerprint: safari
+  reality-opts:
+    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
+    short-id: 9b4f3c3936a17085
+proxy-groups:
+- name: 手动选择
+  type: select
+  proxies:
+  - 🇺🇳 未知地区 | SS | 001
+  - 🇮🇹 意大利 | SS | 001
+  - 🇮🇹 意大利 | SS | 002
+  - 🇺🇳 未知地区 | SS | 002
+  - 🇮🇹 意大利 | SS | 003
+  - 🇮🇹 意大利 | SS | 004
+  - 🇮🇹 意大利 | SS | 005
+  - 🇺🇳 未知地区 | VLESS | 001
+  - 🇺🇳 未知地区 | SS | 003
+  - 🇹🇼 中国台湾 | ANYTLS | 001
+  - 🇷🇺 俄罗斯 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 002
+  - 🇺🇳 未知地区 | VLESS | 003
+  - 🇨🇭 瑞士 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 004
+  - 🇪🇸 西班牙 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 005
+  - 🇺🇳 未知地区 | VLESS | 007
+  - 🇮🇹 意大利 | SS | 006
+  - 🇺🇸 美国 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 008
+  - 🇯🇵 日本 | VLESS | 001
+  - 🇸🇪 瑞典 | VLESS | 001
+  - 🇺🇳 未知地区 | VMESS | 001
+  - 🇺🇳 未知地区 | VLESS | 009
+  - 🇪🇪 爱沙尼亚 | VLESS | 001
+  - 🇺🇳 未知地区 | SS | 004
+  - 🇺🇳 未知地区 | VLESS | 011
+  - 🇳🇱 荷兰 | VLESS | 002
+  - 🇪🇸 西班牙 | SS | 001
+  - 🇮🇹 意大利 | SS | 007
+  - 🇺🇳 未知地区 | VLESS | 012
+  - 🇺🇸 美国 | VLESS | 002
+  - 🇮🇹 意大利 | SS | 008
+  - 🇺🇳 未知地区 | VLESS | 013
+  - 🇳🇱 荷兰 | VLESS | 003
+  - 🇵🇱 波兰 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 014
+  - 🇸🇪 瑞典 | VLESS | 002
+  - 🇮🇹 意大利 | SS | 009
+  - 🇺🇸 美国 | VLESS | 004
+  - 🇺🇸 美国 | VLESS | 005
+  - 🇺🇸 美国 | VLESS | 006
+  - 🇺🇳 未知地区 | VLESS | 015
+  - 🇳🇱 荷兰 | VLESS | 004
+  - 🇪🇸 西班牙 | VLESS | 003
+  - 🇺🇸 美国 | VLESS | 008
+  - 🇺🇳 未知地区 | VLESS | 016
+  - 🇺🇸 美国 | VLESS | 009
+  - 🇺🇸 美国 | VLESS | 010
+  - 🇺🇸 美国 | VLESS | 011
+  - 🇩🇪 德国 | VLESS | 002
+  - 🇺🇸 美国 | VLESS | 012
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,手动选择

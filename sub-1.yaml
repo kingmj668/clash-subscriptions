@@ -1,6 +1,7 @@
 # 免费节点（已去除重复节点）· 来源：735754647 · 今日生成版
 # 原订阅 55 个节点，去除重复 14 个，保留 41 个
 # 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 20:35 北京时间
+# 含「自动测速」分组（url-test 自动避开不通节点），「手动选择」默认选自动测速
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -508,9 +509,57 @@ proxies:
     path: /0616f2d729aa
     mode: auto
 proxy-groups:
+- name: 自动测速
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇩🇪 德国 | SS | 001
+  - 🇮🇹 意大利 | SS | 001
+  - 🇮🇹 意大利 | SS | 002
+  - 🇮🇹 意大利 | SS | 003
+  - 🇮🇹 意大利 | SS | 004
+  - 🇳🇱 荷兰 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 001
+  - 🇵🇱 波兰 | VLESS | 001
+  - 🇹🇼 中国台湾 | ANYTLS | 001
+  - 🇪🇸 西班牙 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 002
+  - 🇮🇹 意大利 | SS | 005
+  - 🇨🇭 瑞士 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 003
+  - 🇺🇳 未知地区 | VLESS | 004
+  - 🇫🇮 芬兰 | VLESS | 001
+  - 🇳🇱 荷兰 | VLESS | 003
+  - 🇺🇸 美国 | VMESS | 001
+  - 🇺🇳 未知地区 | VLESS | 005
+  - 🇺🇳 未知地区 | VLESS | 006
+  - 🇷🇺 俄罗斯 | HYSTERIA2 | 001
+  - 🇮🇹 意大利 | SS | 006
+  - 🇮🇹 意大利 | SS | 007
+  - 🇮🇹 意大利 | SS | 008
+  - 🇺🇸 美国 | VLESS | 001
+  - 🇮🇹 意大利 | SS | 009
+  - 🇺🇳 未知地区 | VLESS | 008
+  - 🇩🇪 德国 | TROJAN | 001
+  - 🇺🇸 美国 | VLESS | 004
+  - 🇺🇸 美国 | VLESS | 005
+  - 🇺🇸 美国 | VLESS | 006
+  - 🇪🇸 西班牙 | VLESS | 002
+  - 🇸🇪 瑞典 | VLESS | 001
+  - 🇭🇰 中国香港 | VLESS | 001
+  - 🇩🇪 德国 | VLESS | 001
+  - 🇺🇳 未知地区 | VLESS | 009
+  - 🇮🇹 意大利 | SS | 010
+  - 🇺🇸 美国 | VLESS | 008
+  - 🇳🇱 荷兰 | VLESS | 007
+  - 🇷🇺 俄罗斯 | VLESS | 001
+  - 🇳🇱 荷兰 | VLESS | 008
 - name: 手动选择
   type: select
   proxies:
+  - 自动测速
   - 🇩🇪 德国 | SS | 001
   - 🇮🇹 意大利 | SS | 001
   - 🇮🇹 意大利 | SS | 002

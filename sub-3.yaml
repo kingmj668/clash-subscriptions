@@ -1,6 +1,7 @@
 # 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
 # 原订阅 36 个节点，去除重复 0 个，保留 36 个
 # 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 20:35 北京时间
+# 含「自动测速」分组（url-test 自动避开不通节点），「手动选择」默认选自动测速
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -349,9 +350,52 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
 proxy-groups:
+- name: 自动测速
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
 - name: 手动选择
   type: select
   proxies:
+  - 自动测速
   - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
   - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
   - 🇺🇸 [490.2ms +/-1ms] vless-2041509423

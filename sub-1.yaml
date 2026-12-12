@@ -1,80 +1,11 @@
-# 合并去重 1：10 条订阅跨订阅去重后按每份 30 个打包（本档 30 个）
-# 来源：原 sub-1…sub-10 合并，同一 server+port+协议只保留第一个；只保留台湾/香港/日本/韩国/美国节点
-# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；打包时间 2026-12-13 00:05（北京时间）
+# 合并去重 1：10 条订阅剔除美国节点后跨订阅去重，按每份 30 个打包（本档 30 个）
+# 只保留台湾/香港/日本/韩国节点；同一 server+port+协议只保留第一个
+# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；打包时间 2026-12-13 00:07（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 [427.1ms +/-9ms] vless-2085040240
-  server: 172.235.51.71
-  port: 443
-  type: vless
-  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
-    short-id: 4bf84b30
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: 🇺🇸 [427.6ms +/-2ms] vless-2041509439
-  server: 172.233.129.172
-  port: 443
-  type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 [490.2ms +/-1ms] vless-2041509423
-  server: 172.235.32.253
-  port: 443
-  type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  udp: true
-  tls: true
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
-  server: 199.127.152.69
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: sJFGoLR6iAbtC08B
-  udp: true
-- name: '[255.8ms +/-2ms] US_speednode_0027'
-  server: 172.64.69.89
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
 - name: 🇯🇵 [546.6ms +/-1ms] vless-2097913302
   server: 139.162.91.235
   port: 443
@@ -177,136 +108,215 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74 | 78ms'
-  password: null
+- type: vless
+  name: '[free18] 🇯🇵_日本 | 519ms'
+  server: 116.206.93.33
   port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sni: 172.64.68.89
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- name: '[freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 722ms'
+  password: x
+  port: 7119
+  server: by-us-fmt-5-edge-1.bringyour.com
   tls: true
   type: http
-  username: null
-- name: '[Eternity] 🇺🇸US-167.88.63.99-0125 | 65.21MB | 90ms'
-  server: 167.88.63.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-38.22.17.219-0169 | 70.535MB | 93ms'
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-172.111.36.123-0159 | 98.009MB | 97ms'
-  server: 172.111.36.123
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-38.121.43.18-0121 | 95.463MB | 97ms'
-  server: 38.121.43.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-173.244.56.9-0161 | 65.247MB | 100ms'
-  server: 173.244.56.9
+  username: 06H4KQSBI29CHR78HMFHTGG791LIIHDT5NEJTF6OJ047GSKR5025K3CJB0
+- type: vless
+  name: '[free18] 🇯🇵_日本 (7) | 732ms'
+  server: 13.196.179.169
   port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: '[Eternity] 🇺🇸US-38.121.43.225-0122 | 62.213MB | 100ms'
-  server: 38.121.43.225
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-38.22.17.129-0126 | 74.484MB | 101ms'
-  server: 38.22.17.129
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Pawdroid] 美国+CloudFlare节点 (6) | 102ms'
-  type: vless
-  server: 172.67.67.89
-  port: 443
-  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
-  encryption: none
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
   tls: true
-  servername: 1.proxy2.us.ci.
-  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
   network: ws
   ws-opts:
-    path: /?ed=2560
+    path: /tyxyws
     headers:
-      Host: 1.proxy2.us.ci.
-- name: '[Eternity] 🇺🇸US-173.244.56.6-0155 | 18.766MB | 104ms'
-  server: 173.244.56.6
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: '[Pawdroid] 美国+CloudFlare节点 (3) | 105ms'
+      Host: jp3.yohototo.top
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 741ms'
   type: vless
-  server: 162.159.158.179
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   encryption: none
-  tls: true
-  servername: iok990.pages.dev
-  skip-cert-verify: true
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: iok990.pages.dev
-- name: '[Eternity] 🇺🇸US-38.121.43.231-0120 | 91.609MB | 106ms'
-  server: 38.121.43.231
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-45.86.51.18-0115 | 268.248MB | 109ms'
-  server: 45.86.51.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: 2022-blake3-aes-256-gcm
-  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e | 112ms'
-  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
-  port: 2096
-  server: 16.216.65.71
-  type: ss
-- name: '[Eternity] 🇺🇸US-185.230.230.18-0112 | 289.734MB | 114ms'
-  server: 185.230.230.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-95.215.201.18-0113 | 74.174MB | 117ms'
-  server: 95.215.201.18
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[Eternity] 🇺🇸US-172.111.38.72-0184 | 70.514MB | 117ms'
-  server: 172.111.38.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    headers: {}
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1616... #2 | 120ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
+  name: '[ermaozi] 🇯🇵[www.v2nodes.com] ss-JP-1544... | 765ms'
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
   type: ss
-- name: '[Eternity] 🇺🇸US-216.106.178.169-0194 | 76.0MB | 124ms'
-  server: 216.106.178.169
-  port: 19999
+- name: '[Eternity] 🇯🇵JP-84.247.155.196-0243 | 0.215MB | 802ms'
+  server: 84.247.155.196
+  port: 443
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: 3eOFeNssde7PYYMv
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 819ms'
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: '[Eternity] 🇭🇰HK-156.245.232.239-0256 | 0.004MB | 822ms'
+  server: 156.245.232.239
+  port: 35043
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: '[freeSub] D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_9d3ee5ab | 900ms'
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_27a9d57e | 922ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 1187ms'
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+- name: '[Eternity] 🇯🇵JP-168.138.205.100-0227 | 0.002MB | 1212ms'
+  server: jpa.123069.xyz
+  port: 53758
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- type: vless
+  name: '[free18] 🇯🇵_日本 (4) | 1241ms'
+  server: 62.106.70.68
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- client-fingerprint: chrome
+  name: '[ermaozi] 🇭🇰 香港 | HKG #3 | 1525ms'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 122.10.119.252
+  servername: helloapps.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
+  ws-opts:
+    headers:
+      Host: helloapps.cc.cd
+    path: /
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 2153ms'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: '[freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 2494ms'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- type: anytls
+  name: 🇹🇼 中国台湾 | ANYTLS | 001
+  server: vv.woyaosongwaimai.top
+  port: 55005
+  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
+  tls: true
+  servername: tw2.jueduibupao.top
+  sni: tw2.jueduibupao.top
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | VLESS | 001
+  type: vless
+  server: 62.lwdh.us
+  port: 12952
+  uuid: d68fbc96-5187-4b8f-965e-eecd7a699e81
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 62.lwdh.us
+  client-fingerprint: edge
+- name: 🇯🇵 11@exclavevpn
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: 38.207.136.9
+  skip-cert-verify: true
+  sni: jp.fuxe-source.top
+  tls: false
+  type: hysteria2
+- name: 🇯🇵 10@exclavevpn
+  password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
+  port: 3488
+  server: 135.149.36.252
+  skip-cert-verify: true
+  sni: admin.blob.core.windows.net
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇭🇰[www.v2nodes.com] vless-HK
+  network: ws
+  port: 443
+  server: 185.155.235.58
+  servername: senflarelink-node-ze0qm5.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-ze0qm5.pages.dev
+    path: /
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇭🇰 香港 | HKG #1'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss

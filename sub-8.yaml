@@ -1,10 +1,17 @@
 # 免费节点（已去除重复节点）· 来源：Barabama · FreeNodes
 # 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 370 个，保留 116 个（台湾6、香港15、日本10、韩国4、美国81），剔除其他地区 154 个、识别不出地区 100 个
-# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；更新时间 2026-12-12 22:11（北京时间）
+# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 40 条分流规则（geodata 自动更新+广告拦截）；更新时间 2026-12-12 22:11（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  geoip: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
+  geosite: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat"
+  mmdb: "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
 proxies:
 - type: anytls
   name: 🇹🇼TW台湾丨yoyapai.com
@@ -1816,6 +1823,8 @@ proxy-groups:
 rules:
 - GEOIP,private,DIRECT,no-resolve
 - GEOSITE,private,DIRECT
+- GEOSITE,cn,DIRECT
+- GEOSITE,category-ads-all,REJECT
 - GEOSITE,category-ai-!cn,手动选择
 - GEOSITE,youtube,手动选择
 - GEOSITE,netflix,手动选择
@@ -1850,6 +1859,5 @@ rules:
 - GEOSITE,bilibili,DIRECT
 - GEOSITE,googlefcm,手动选择
 - GEOSITE,geolocation-!cn,手动选择
-- GEOSITE,cn,DIRECT
-- GEOIP,CN,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
 - MATCH,手动选择

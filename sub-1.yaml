@@ -1,558 +1,393 @@
-# 免费节点（已去除重复节点）· 来源：735754647 · 今日生成版
-# 原订阅 55 个节点，去除重复 14 个，保留 41 个
-# 去重口径：同一 server+port+协议只保留一个 · 生成时间 2026-12-12 21:46 北京时间
-# 含「自动测速」分组（url-test 自动避开不通节点），「手动选择」默认选自动测速；39 条分流规则
+# 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
+# 原订阅 36 个节点，去除重复 0 个，保留 36 个
+# 去重口径：同一 server+port+协议只保留第一个；含自动测速分组与 39 条分流规则；生成时间 2026-12-12 21:54（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 | SS | 001
-  type: ss
-  server: 193.106.222.179
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF
-  udp: true
-- type: ss
-  name: 🇮🇹 意大利 | SS | 001
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 | SS | 002
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 | SS | 003
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 | SS | 004
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇳🇱 荷兰 | VLESS | 001
-  server: 165.231.104.218
-  port: 8443
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: api-v2.adhara.gripe
-  sni: api-v2.adhara.gripe
-  skip-cert-verify: false
-  alpn:
-  - h2
-  client-fingerprint: firefox
-- name: 🇺🇳 未知地区 | VLESS | 001
-  server: 150.241.87.52
+- name: 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  server: 172.235.51.71
   port: 443
   type: vless
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-  servername: pl.galacticworld.online
-  client-fingerprint: qq
-  network: tcp
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
   udp: true
-- name: 🇵🇱 波兰 | VLESS | 001
-  type: vless
-  server: pl6.starmy.store
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: pl6.starmy.store
-  client-fingerprint: edge
-  reality-opts:
-    public-key: Ut8OztSIXYWJeHXfSZd1Vq3wGrbvoGNJHH3ZLM-3DFU
-    short-id: c9c6dbc6d1c39b51
-- type: anytls
-  name: 🇹🇼 中国台湾 | ANYTLS | 001
-  server: vv.woyaosongwaimai.top
-  port: 55005
-  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
-  tls: true
-  servername: tw2.jueduibupao.top
-  sni: tw2.jueduibupao.top
+  servername: itunes.apple.com
   skip-cert-verify: true
-- name: 🇪🇸 西班牙 | VLESS | 001
-  type: vless
-  server: 169.40.37.218
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
   reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-- type: vless
-  name: 🇺🇳 未知地区 | VLESS | 002
-  server: c2a3fcg.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- type: ss
-  name: 🇮🇹 意大利 | SS | 005
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  tls: false
-  skip-cert-verify: false
-- name: 🇨🇭 瑞士 | VLESS | 001
-  type: vless
-  server: e3b2d8x.ch1.h1clayd.click
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: e3b2d8x.ch1.h1clayd.click
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
-  network: xhttp
-  xhttp-opts:
-    path: /958588e311e6
-    mode: auto
-- name: 🇺🇳 未知地区 | VLESS | 003
-  type: vless
-  server: 201.24.125.191
-  port: 25570
-  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: kookas.fi
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-- name: 🇺🇳 未知地区 | VLESS | 004
-  type: vless
-  server: 45.132.178.173
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: ger10.starmy.store
-  client-fingerprint: edge
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 3e8477a53e7269ba
-- name: 🇫🇮 芬兰 | VLESS | 001
-  type: vless
-  server: fin5.starmy.store
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fin5.starmy.store
-  client-fingerprint: edge
-  reality-opts:
-    public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg
-    short-id: 4ea7e74904da4c0f
-- name: 🇳🇱 荷兰 | VLESS | 003
-  type: vless
-  server: ntl.vmagnum.win
-  port: 8443
-  uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: api.adhara.gripe
-  client-fingerprint: firefox
-  alpn:
-  - h2
-- name: 🇺🇸 美国 | VMESS | 001
-  server: 172.245.106.236
-  port: 23567
-  type: vmess
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /x
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-  udp: true
-- name: 🇺🇳 未知地区 | VLESS | 005
-  type: vless
-  server: 48.102.143.203
-  port: 8443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.oxaeprivett.online
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+    support-x25519mlkem768: true
   client-fingerprint: chrome
-  reality-opts:
-    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
-    short-id: a1b2c3d4e5f601
-- name: 🇺🇳 未知地区 | VLESS | 006
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
-  udp: true
   network: ws
   ws-opts:
-    path: /pro
-    headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
-- name: 🇷🇺 俄罗斯 | HYSTERIA2 | 001
-  type: hysteria2
-  server: 103.88.243.142
-  port: 11592
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
-- type: ss
-  name: 🇮🇹 意大利 | SS | 006
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 | SS | 007
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 | SS | 008
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇺🇸 美国 | VLESS | 001
-  server: 8cc3e3t.us12.safetunn.shop
+    path: /ws
+    headers: {}
+- name: 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  server: 172.233.129.172
   port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  type: vless
+  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
   udp: true
   tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
-  sni: 8cc3e3t.us12.safetunn.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  servername: itunes.apple.com
+  skip-cert-verify: true
   reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-- type: ss
-  name: 🇮🇹 意大利 | SS | 009
+    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
+    short-id: 5818adc3
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  server: 172.235.32.253
+  port: 443
+  type: vless
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  server: 199.127.152.69
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: sJFGoLR6iAbtC08B
+  udp: true
+- name: '[255.8ms +/-2ms] US_speednode_0027'
+  server: 172.64.69.89
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
   server: 202.50.253.72
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: ss
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇳 未知地区 | VLESS | 008
-  type: vless
-  server: 48.102.143.203
-  port: 4443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+- name: 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: www.oxaeprivett.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo
-    short-id: a1b2c3d4e5f602
-  network: xhttp
-  xhttp-opts: {}
-- type: trojan
-  name: 🇩🇪 德国 | TROJAN | 001
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  servername: hk.catxstar.com
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- type: vless
-  name: 🇺🇸 美国 | VLESS | 004
-  server: 153.56.230.6
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 0592efg.us8.h1clayd.click
-  sni: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: edge
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-- name: 🇺🇸 美国 | VLESS | 005
-  type: vless
-  server: y5.20260926-0x.ccwu.cc
-  port: 443
-  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
-  udp: true
-  tls: true
-  servername: y5.20260926-0x.ccwu.cc
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  network: xhttp
-  xhttp-opts:
-    path: /e7E93LJY9hroqllntVJ3
-    mode: auto
-- name: 🇺🇸 美国 | VLESS | 006
-  type: vless
-  server: ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  port: 443
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
-  udp: true
-  tls: true
-  servername: ssss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  network: xhttp
-  xhttp-opts:
-    path: /dZIHpycrE61WGREiZbV
-    mode: auto
-- name: 🇪🇸 西班牙 | VLESS | 002
-  type: vless
-  server: 35752dr.es1.hopnode.icu
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-- name: 🇸🇪 瑞典 | VLESS | 001
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-- name: 🇭🇰 中国香港 | VLESS | 001
-  type: vless
-  server: 62.lwdh.us
-  port: 12952
-  uuid: d68fbc96-5187-4b8f-965e-eecd7a699e81
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 62.lwdh.us
-  client-fingerprint: edge
-- type: vless
-  name: 🇩🇪 德国 | VLESS | 001
-  server: 89.150.40.253
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- type: vless
-  name: 🇺🇳 未知地区 | VLESS | 009
-  server: 196.196.148.234
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
-  sni: 8cc3e3t.us12.safetunn.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-- type: ss
-  name: 🇮🇹 意大利 | SS | 010
+- name: 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
   server: 202.50.253.36
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: ss
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸 美国 | VLESS | 008
+- name: 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  server: 139.162.91.235
+  port: 443
   type: vless
-  server: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  port: 443
-  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
   udp: true
   tls: true
-  servername: ss.0ab62183-3cf1-45db-9b75-fc16b366e4af.ccwu.cc
-  alpn:
-  - h3
-  network: xhttp
-  xhttp-opts:
-    path: /wL6e7TsmFZmCYG2U
-    mode: auto
-- name: 🇳🇱 荷兰 | VLESS | 007
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  server: 45.63.127.213
+  port: 443
   type: vless
-  server: 76574ct.nl8.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   udp: true
   tls: true
-  servername: 76574ct.nl8.h1clayd.click
-  client-fingerprint: safari
+  servername: itunes.apple.com
+  skip-cert-verify: true
   reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-    short-id: 2ca59bdc5121f921
-- type: vless
-  name: 🇷🇺 俄罗斯 | VLESS | 001
-  server: 80.66.79.158
-  port: 443
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: 90ac46t.msk1.safetunn.shop
-  sni: 90ac46t.msk1.safetunn.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-- name: 🇳🇱 荷兰 | VLESS | 008
+- name: 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  server: 139.162.91.137
+  port: 443
   type: vless
-  server: fc82dfx.nl8.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   udp: true
   tls: true
-  servername: fc82dfx.nl8.h1clayd.click
-  client-fingerprint: ios
+  servername: itunes.apple.com
+  skip-cert-verify: true
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  network: xhttp
-  xhttp-opts:
-    path: /0616f2d729aa
-    mode: auto
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[496.6ms +/-5ms] DK_speednode_0005'
+  server: 158.173.154.4
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[504.5ms +/-7ms] DK_speednode_0004'
+  server: 158.173.154.1
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[559.0ms +/-4ms] GB_speednode_0008'
+  server: 212.102.63.31
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[504.6ms +/-12ms] NL_speednode_0019'
+  server: 84.17.47.149
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[523.8ms +/-1ms] NL_speednode_0015'
+  server: 84.17.47.148
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[526.9ms +/-0ms] DK_speednode_0006'
+  server: 158.173.154.5
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  server: 103.115.18.178
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: VMCcuRGQhsEH3Btw
+  udp: true
+- name: 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  server: 139.162.91.209
+  port: 443
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[546.4ms +/-10ms] NL_speednode_0018'
+  server: 84.17.47.147
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[590.2ms +/-11ms] BE_speednode_0001'
+  server: 146.70.123.98
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[609.4ms +/-8ms] NL_speednode_0014'
+  server: 149.36.51.129
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[550.7ms +/-20ms] NL_speednode_0022'
+  server: 84.17.47.124
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[602.8ms +/-1ms] NL_speednode_0016'
+  server: 84.17.47.125
+  port: 9002
+  type: http
+  username: 'null'
+  password: 'null'
+  tls: true
+  skip-cert-verify: true
+- name: '[662.4ms +/-4ms] DE_speednode_0003'
+  server: 149.36.50.1
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: '[661.4ms +/-3ms] BR_speednode_0002'
+  server: 152.233.16.174
+  port: 9443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  server: 139.162.91.247
+  port: 443
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: '[678.9ms +/-1ms] FR_speednode_0007'
+  server: 87.98.174.157
+  port: 6103
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇱 [586.6ms +/-3ms] vless-2149396359
+  server: 165.231.104.218
+  port: 8443
+  type: vless
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api-v2.adhara.gripe
+  skip-cert-verify: true
+  client-fingerprint: chrome
 proxy-groups:
 - name: 自动测速
   type: url-test
   proxies:
-  - 🇩🇪 德国 | SS | 001
-  - 🇮🇹 意大利 | SS | 001
-  - 🇮🇹 意大利 | SS | 002
-  - 🇮🇹 意大利 | SS | 003
-  - 🇮🇹 意大利 | SS | 004
-  - 🇳🇱 荷兰 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 001
-  - 🇵🇱 波兰 | VLESS | 001
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇪🇸 西班牙 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
-  - 🇮🇹 意大利 | SS | 005
-  - 🇨🇭 瑞士 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 003
-  - 🇺🇳 未知地区 | VLESS | 004
-  - 🇫🇮 芬兰 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 003
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇳 未知地区 | VLESS | 005
-  - 🇺🇳 未知地区 | VLESS | 006
-  - 🇷🇺 俄罗斯 | HYSTERIA2 | 001
-  - 🇮🇹 意大利 | SS | 006
-  - 🇮🇹 意大利 | SS | 007
-  - 🇮🇹 意大利 | SS | 008
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇮🇹 意大利 | SS | 009
-  - 🇺🇳 未知地区 | VLESS | 008
-  - 🇩🇪 德国 | TROJAN | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇪🇸 西班牙 | VLESS | 002
-  - 🇸🇪 瑞典 | VLESS | 001
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇩🇪 德国 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 009
-  - 🇮🇹 意大利 | SS | 010
-  - 🇺🇸 美国 | VLESS | 008
-  - 🇳🇱 荷兰 | VLESS | 007
-  - 🇷🇺 俄罗斯 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 008
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -560,47 +395,42 @@ proxy-groups:
   type: select
   proxies:
   - 自动测速
-  - 🇩🇪 德国 | SS | 001
-  - 🇮🇹 意大利 | SS | 001
-  - 🇮🇹 意大利 | SS | 002
-  - 🇮🇹 意大利 | SS | 003
-  - 🇮🇹 意大利 | SS | 004
-  - 🇳🇱 荷兰 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 001
-  - 🇵🇱 波兰 | VLESS | 001
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇪🇸 西班牙 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
-  - 🇮🇹 意大利 | SS | 005
-  - 🇨🇭 瑞士 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 003
-  - 🇺🇳 未知地区 | VLESS | 004
-  - 🇫🇮 芬兰 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 003
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇳 未知地区 | VLESS | 005
-  - 🇺🇳 未知地区 | VLESS | 006
-  - 🇷🇺 俄罗斯 | HYSTERIA2 | 001
-  - 🇮🇹 意大利 | SS | 006
-  - 🇮🇹 意大利 | SS | 007
-  - 🇮🇹 意大利 | SS | 008
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇮🇹 意大利 | SS | 009
-  - 🇺🇳 未知地区 | VLESS | 008
-  - 🇩🇪 德国 | TROJAN | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇪🇸 西班牙 | VLESS | 002
-  - 🇸🇪 瑞典 | VLESS | 001
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇩🇪 德国 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 009
-  - 🇮🇹 意大利 | SS | 010
-  - 🇺🇸 美国 | VLESS | 008
-  - 🇳🇱 荷兰 | VLESS | 007
-  - 🇷🇺 俄罗斯 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 008
+  - 🇺🇸 [427.1ms +/-9ms] vless-2085040240
+  - 🇺🇸 [427.6ms +/-2ms] vless-2041509439
+  - 🇺🇸 [490.2ms +/-1ms] vless-2041509423
+  - 🇮🇹 [473.5ms +/-1ms] shadowsocks-1875023019
+  - 🇺🇸 [324.3ms +/-3ms] shadowsocks-2150281431
+  - '[255.8ms +/-2ms] US_speednode_0027'
+  - 🇮🇹 [483.8ms +/-0ms] shadowsocks-1875023048
+  - 🇮🇹 [493.4ms +/-0ms] shadowsocks-1875022930
+  - 🇮🇹 [501.8ms +/-2ms] shadowsocks-1875023050
+  - 🇮🇹 [476.7ms +/-2ms] 🇮🇹
+  - 🇮🇹 [482.6ms +/-1ms] 🇮🇹
+  - 🇮🇹 [487.9ms +/-1ms] 🇮🇹
+  - 🇮🇹 [503.8ms +/-2ms] shadowsocks-1875023007
+  - 🇯🇵 [546.6ms +/-1ms] vless-2097913302
+  - 🇯🇵 [550.7ms +/-1ms] vless-2107276051
+  - 🇮🇹 [513.9ms +/-2ms] 🇮🇹
+  - 🇯🇵 [552.8ms +/-4ms] vless-2041509420
+  - '[496.6ms +/-5ms] DK_speednode_0005'
+  - '[504.5ms +/-7ms] DK_speednode_0004'
+  - '[559.0ms +/-4ms] GB_speednode_0008'
+  - 🇮🇹 [480.7ms +/-3ms] 🇮🇹
+  - '[504.6ms +/-12ms] NL_speednode_0019'
+  - '[523.8ms +/-1ms] NL_speednode_0015'
+  - '[526.9ms +/-0ms] DK_speednode_0006'
+  - 🇯🇵 [416.4ms +/-7ms] shadowsocks-2150281432
+  - 🇯🇵 [623.4ms +/-1ms] vless-2107276048
+  - '[546.4ms +/-10ms] NL_speednode_0018'
+  - '[590.2ms +/-11ms] BE_speednode_0001'
+  - '[609.4ms +/-8ms] NL_speednode_0014'
+  - '[550.7ms +/-20ms] NL_speednode_0022'
+  - '[602.8ms +/-1ms] NL_speednode_0016'
+  - '[662.4ms +/-4ms] DE_speednode_0003'
+  - '[661.4ms +/-3ms] BR_speednode_0002'
+  - 🇯🇵 [590.9ms +/-112ms] vless-2050889348
+  - '[678.9ms +/-1ms] FR_speednode_0007'
+  - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
   - DIRECT
 rules:
 - GEOIP,private,DIRECT,no-resolve

@@ -390,7 +390,7 @@ proxy-groups:
   - '[678.9ms +/-1ms] FR_speednode_0007'
   - 🇳🇱 [586.6ms +/-3ms] vless-2149396359
   url: http://www.gstatic.com/generate_204
-  interval: 300
+  interval: 3600
   tolerance: 50
 - name: 手动选择
   type: select

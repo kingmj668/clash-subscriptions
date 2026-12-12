@@ -554,7 +554,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 | VLESS | 001
   - 🇳🇱 荷兰 | VLESS | 008
   url: http://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 300
   tolerance: 50
 - name: 手动选择
   type: select

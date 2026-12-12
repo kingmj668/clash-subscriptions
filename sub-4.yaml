@@ -5326,7 +5326,7 @@ proxy-groups:
   - vmess-1960827250
   - vmess-2150011998
   url: http://www.gstatic.com/generate_204
-  interval: 3600
+  interval: 300
   tolerance: 50
 - name: 手动选择
   type: select

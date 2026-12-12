@@ -1,168 +1,95 @@
-# 合并去重 4：10 条订阅剔除美国节点后跨订阅去重，按每份 30 个打包（本档 30 个）
-# 只保留台湾/香港/日本/韩国节点；同一 server+port+协议只保留第一个
-# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；打包时间 2026-12-13 00:07（北京时间）
+# 韩国节点：10 个源合并跨源去重后按地区分类（本文件 17 个）
+# 只保留台湾/香港/日本/韩国/新加坡五地，美国及其他地区已剔除；同一 server+port+协议只保留第一个
+# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；更新时间 2026-12-13 00:13（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (2)
-  server: 91.193.58.195
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 741ms'
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  encryption: none
   network: ws
   ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (3)
-  server: 91.193.58.141
+    path: /
+    headers: {}
+- cipher: chacha20-ietf-poly1305
+  name: '[ermaozi] 🇰🇷[www.v2nodes.com] ss-KR-1126... | 819ms'
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- name: '[zhuhaiuk] KR - zhuhai.uk 02 | 2153ms'
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+- name: 🇰🇷 韩国 | TROJAN | 001
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27190
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇰🇷KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (4)
-  server: 91.193.58.117
-  port: 443
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  udp: true
-  tls: true
-  servername: jamph131-1228.pages.dev
-  sni: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: jamph131-1228.pages.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (5)
-  server: 91.193.58.93
-  port: 80
-  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
-  udp: true
+  server: 54.180.202.251
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pyip=Telegram🇨🇳+@WangCai2
-    headers:
-      Host: plain-darkness-90ea.259.workers.dev
+  type: hysteria2
+- name: 🇰🇷 韩国 | KOR 2
+  server: mklds1.pmxu.net
+  port: 11216
+  type: mieru
+  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  multiplexing: MULTIPLEXING_LOW
+  transport: TCP
+  udp: true
+- name: 🇰🇷 韩国 | KOR 3
+  server: hcuvjkl.pmxu.net
+  port: 51017
+  type: mieru
+  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  multiplexing: MULTIPLEXING_LOW
+  transport: TCP
+  udp: true
 - type: vless
-  name: 🇯🇵JP日本丨yoyapai.com
-  server: 2.27.27.64
+  name: 🇰🇷_韩国
+  server: 107.149.126.51
   port: 443
-  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: jp.musicwave.net
-  sni: jp.musicwave.net
+  servername: www.17173.com
+  sni: www.17173.com
   skip-cert-verify: false
   client-fingerprint: chrome
   reality-opts:
-    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
-    short-id: 825d392c67e4
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
 - type: vless
-  name: 🇯🇵JP日本丨yoyapai.com (2)
-  server: 155.248.168.35
-  port: 18122
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  udp: true
-  tls: true
-  servername: notls.lukongtou.eu.org
-  sni: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
-- type: vless
-  name: 🇯🇵JP日本丨yoyapai.com (3)
-  server: 38.47.96.220
-  port: 11424
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  udp: true
-  tls: true
-  servername: notls.lukongtou.eu.org
-  sni: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: Telegram-WangCai2🇨🇳
-    headers:
-      Host: notls.lukongtou.eu.org
-- type: vless
-  name: 🇭🇰HK香港丨yoyapai.com (6)
-  server: 91.193.58.243
-  port: 80
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pyip=Telegram-WangCai2🇨🇳
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-- type: vless
-  name: 🇭🇰HK香港丨yoyapai.com (7)
-  server: 91.193.58.246
-  port: 80
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pyip=Telegram-WangCai2🇨🇳
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-- type: vless
-  name: 🇭🇰HK香港節點丨yoyapai.com (6)
-  server: 91.193.58.92
-  port: 80
-  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /pyip=Telegram🇨🇳+@WangCai2
-    headers:
-      Host: plain-darkness-90ea.259.workers.dev
-- type: vless
-  name: JP日本丨yoyapai.com
-  server: 64.176.62.54
+  name: 🇰🇷_韩国 (2)
+  server: 43.155.208.90
   port: 443
-  uuid: 12e35bfe-1e79-4cf1-8a8e-22a242e97408
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.amazon.com
-  sni: www.amazon.com
+  servername: w.fugui.us
+  sni: w.fugui.us
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: d1LjsQHtTCj7kHx2LHFisVDPc_xOtKnugy5YRFKXqUs
-    short-id: '39'
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: 9cab9354c40d5f68
 - type: vless
   name: 🇰🇷KR韩国丨yoyapai.com
   server: 116.93.199.28
@@ -180,20 +107,6 @@ proxies:
     headers:
       Host: ylnhh.cc.cd
 - type: vless
-  name: 🇹🇼TW臺灣丨yoyapai.com
-  server: 34.80.248.240
-  port: 443
-  uuid: 31a40f42-4ad6-4a32-a760-71102b459584
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: qvekI7tKB1NDnZA6JcS_24aV4n8mlCbI3SFvkRr22wg
-    short-id: d74a6321deec9f31
-- type: vless
   name: 🇰🇷KR韩國丨yoyapai.com
   server: 104.17.144.29
   port: 8880
@@ -206,18 +119,6 @@ proxies:
     path: /pyip=ProxyIP.KR.CMLiussss.net
     headers:
       Host: spring-sound-8d8e.36-9ff.workers.dev
-- type: vless
-  name: 🇭🇰HK香港丨yoyapai.com (8)
-  server: 27.44.143.169
-  port: 14343
-  uuid: 1b60cff4-49ce-4bf3-9027-e4f9c47d6158
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: thuk.huaweiyouxuan.com
-  sni: thuk.huaweiyouxuan.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
 - type: vmess
   name: 🇰🇷KR韩国
   server: dp8yk.xiaoyan.io
@@ -233,53 +134,6 @@ proxies:
     path: /
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-- type: trojan
-  name: 🇭🇰HK香港丨yoyapai.com (9)
-  server: sclass-00.catcat321.com
-  port: 20103
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  udp: true
-  tls: true
-  servername: hk.catxstar.com
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- type: vless
-  name: TW台湾(mibei77.com 米贝节点分享) (2)
-  server: 212.115.55.88
-  port: 8443
-  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
-  udp: true
-  tls: true
-  servername: lesnoy-cherdak.duckdns.org
-  sni: lesnoy-cherdak.duckdns.org
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vless-grpc-reality
-- type: vless
-  name: TW台湾(mibei77.com 米贝节点分享) (3)
-  server: sky1.tw.fastline0927.com
-  port: 443
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-- type: hysteria2
-  name: TW台湾(mibei77.com 米贝节点分享) (4)
-  server: sky1.tw.fastline0927.com
-  port: 443
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  udp: true
-  servername: sky1.tw.fastline0927.com
-  sni: sky1.tw.fastline0927.com
-  skip-cert-verify: false
 - type: vless
   name: KR韩国(mibei77.com 米贝节点分享)
   server: kd1.kr.fastline0927.com
@@ -295,130 +149,6 @@ proxies:
   reality-opts:
     public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
     short-id: 0a8811f9c2090394
-- type: vless
-  name: JP日本(mibei77.com 米贝节点分享)
-  server: se1.jp.fastline0927.com
-  port: 443
-  uuid: 7858b795-6585-4b85-974b-2130209d16a8
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.hhgaa.cc
-  sni: www.hhgaa.cc
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
-    short-id: c5967a84c78d02d3
-- type: hysteria2
-  name: JP日本(mibei77.com 米贝节点分享) (2)
-  server: cn2.jp.fastline0927.com
-  port: 443
-  password: h_JYIv3UPQtWnndOyzshsUNJ
-  udp: true
-  servername: cn2.jp.fastline0927.com
-  sni: cn2.jp.fastline0927.com
-  skip-cert-verify: false
-- name: 🇯🇵JP_1|159KB/s|K001-260618 [9b3e2b1e02b8]
-  cipher: chacha20-ietf-poly1305
-  password: wZMrP9NAAYp7RVDmqUjnEg
-  port: 443
-  server: 167.17.179.141
-  sub_tag: K001-260618
-  type: ss
-  udp: true
-- name: 🇯🇵 日本3|@ripaojiedian
-  server: 139.162.91.182
-  port: 443
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇯🇵 日本4|@ripaojiedian
-  server: 172.105.197.24
-  port: 443
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇯🇵 日本|@ripaojiedian
-  server: 45.76.100.165
-  port: 443
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: 🇭🇰 香港|@ripaojiedian
-  server: 191.223.39.246
-  port: 443
-  type: vless
-  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇯🇵 日本2|@ripaojiedian
-  server: 107.148.2.129
-  port: 443
-  type: vless
-  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇰🇷 韩国|@ripaojiedian
   server: 107.149.126.52
   port: 443
@@ -435,3 +165,50 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_1|146KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189,kr
+  sub_tag: M003-260806
+  type: hysteria2
+  up: ''
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_2|230KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: bing.com
+  sub_tag: A004-260618
+  type: hysteria2
+  up: ''
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇰🇷KR_3|86KB/s|B007-260618
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers: {}
+    path: /cctv13.m3u8
+  xudp: true
+  packet-encoding: xudp

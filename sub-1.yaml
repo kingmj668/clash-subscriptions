@@ -1,6 +1,6 @@
-# 免费节点（已去除重复节点）· 来源：LeilaoMi · 国内可达版
-# 地区筛选：只保留台湾/香港/日本/韩国/美国节点；筛选前 36 个，保留 11 个（台湾0、香港0、日本6、韩国0、美国5），剔除其他地区 11 个、识别不出地区 14 个
-# 去重口径：同一 server+port+协议只保留第一个；纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；更新时间 2026-12-12 22:11（北京时间）
+# 合并去重 1：10 条订阅跨订阅去重后按每份 30 个打包（本档 30 个）
+# 来源：原 sub-1…sub-10 合并，同一 server+port+协议只保留第一个；只保留台湾/香港/日本/韩国/美国节点
+# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；打包时间 2026-12-13 00:05（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -177,3 +177,136 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74 | 78ms'
+  password: null
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sni: 172.64.68.89
+  tls: true
+  type: http
+  username: null
+- name: '[Eternity] 🇺🇸US-167.88.63.99-0125 | 65.21MB | 90ms'
+  server: 167.88.63.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-38.22.17.219-0169 | 70.535MB | 93ms'
+  server: 38.22.17.219
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-172.111.36.123-0159 | 98.009MB | 97ms'
+  server: 172.111.36.123
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-38.121.43.18-0121 | 95.463MB | 97ms'
+  server: 38.121.43.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-173.244.56.9-0161 | 65.247MB | 100ms'
+  server: 173.244.56.9
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: '[Eternity] 🇺🇸US-38.121.43.225-0122 | 62.213MB | 100ms'
+  server: 38.121.43.225
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-38.22.17.129-0126 | 74.484MB | 101ms'
+  server: 38.22.17.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Pawdroid] 美国+CloudFlare节点 (6) | 102ms'
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  encryption: none
+  tls: true
+  servername: 1.proxy2.us.ci.
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2560
+    headers:
+      Host: 1.proxy2.us.ci.
+- name: '[Eternity] 🇺🇸US-173.244.56.6-0155 | 18.766MB | 104ms'
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: '[Pawdroid] 美国+CloudFlare节点 (3) | 105ms'
+  type: vless
+  server: 162.159.158.179
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  encryption: none
+  tls: true
+  servername: iok990.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: iok990.pages.dev
+- name: '[Eternity] 🇺🇸US-38.121.43.231-0120 | 91.609MB | 106ms'
+  server: 38.121.43.231
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-45.86.51.18-0115 | 268.248MB | 109ms'
+  server: 45.86.51.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: 2022-blake3-aes-256-gcm
+  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_6737b60e | 112ms'
+  password: AOi5jxhye6vphDseK5nDKS5yw1DBwnFyMTAoXEeXn/0=
+  port: 2096
+  server: 16.216.65.71
+  type: ss
+- name: '[Eternity] 🇺🇸US-185.230.230.18-0112 | 289.734MB | 114ms'
+  server: 185.230.230.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-95.215.201.18-0113 | 74.174MB | 117ms'
+  server: 95.215.201.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[Eternity] 🇺🇸US-172.111.38.72-0184 | 70.514MB | 117ms'
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1616... #2 | 120ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.152.38
+  type: ss
+- name: '[Eternity] 🇺🇸US-216.106.178.169-0194 | 76.0MB | 124ms'
+  server: 216.106.178.169
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

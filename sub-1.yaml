@@ -509,99 +509,120 @@ proxies:
     path: /0616f2d729aa
     mode: auto
 proxy-groups:
-- name: 自动测速
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  proxies:
-  - 🇩🇪 德国 | SS | 001
-  - 🇮🇹 意大利 | SS | 001
-  - 🇮🇹 意大利 | SS | 002
-  - 🇮🇹 意大利 | SS | 003
-  - 🇮🇹 意大利 | SS | 004
-  - 🇳🇱 荷兰 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 001
-  - 🇵🇱 波兰 | VLESS | 001
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇪🇸 西班牙 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
-  - 🇮🇹 意大利 | SS | 005
-  - 🇨🇭 瑞士 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 003
-  - 🇺🇳 未知地区 | VLESS | 004
-  - 🇫🇮 芬兰 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 003
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇳 未知地区 | VLESS | 005
-  - 🇺🇳 未知地区 | VLESS | 006
-  - 🇷🇺 俄罗斯 | HYSTERIA2 | 001
-  - 🇮🇹 意大利 | SS | 006
-  - 🇮🇹 意大利 | SS | 007
-  - 🇮🇹 意大利 | SS | 008
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇮🇹 意大利 | SS | 009
-  - 🇺🇳 未知地区 | VLESS | 008
-  - 🇩🇪 德国 | TROJAN | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇪🇸 西班牙 | VLESS | 002
-  - 🇸🇪 瑞典 | VLESS | 001
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇩🇪 德国 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 009
-  - 🇮🇹 意大利 | SS | 010
-  - 🇺🇸 美国 | VLESS | 008
-  - 🇳🇱 荷兰 | VLESS | 007
-  - 🇷🇺 俄罗斯 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 008
-- name: 手动选择
-  type: select
-  proxies:
-  - 自动测速
-  - 🇩🇪 德国 | SS | 001
-  - 🇮🇹 意大利 | SS | 001
-  - 🇮🇹 意大利 | SS | 002
-  - 🇮🇹 意大利 | SS | 003
-  - 🇮🇹 意大利 | SS | 004
-  - 🇳🇱 荷兰 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 001
-  - 🇵🇱 波兰 | VLESS | 001
-  - 🇹🇼 中国台湾 | ANYTLS | 001
-  - 🇪🇸 西班牙 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 002
-  - 🇮🇹 意大利 | SS | 005
-  - 🇨🇭 瑞士 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 003
-  - 🇺🇳 未知地区 | VLESS | 004
-  - 🇫🇮 芬兰 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 003
-  - 🇺🇸 美国 | VMESS | 001
-  - 🇺🇳 未知地区 | VLESS | 005
-  - 🇺🇳 未知地区 | VLESS | 006
-  - 🇷🇺 俄罗斯 | HYSTERIA2 | 001
-  - 🇮🇹 意大利 | SS | 006
-  - 🇮🇹 意大利 | SS | 007
-  - 🇮🇹 意大利 | SS | 008
-  - 🇺🇸 美国 | VLESS | 001
-  - 🇮🇹 意大利 | SS | 009
-  - 🇺🇳 未知地区 | VLESS | 008
-  - 🇩🇪 德国 | TROJAN | 001
-  - 🇺🇸 美国 | VLESS | 004
-  - 🇺🇸 美国 | VLESS | 005
-  - 🇺🇸 美国 | VLESS | 006
-  - 🇪🇸 西班牙 | VLESS | 002
-  - 🇸🇪 瑞典 | VLESS | 001
-  - 🇭🇰 中国香港 | VLESS | 001
-  - 🇩🇪 德国 | VLESS | 001
-  - 🇺🇳 未知地区 | VLESS | 009
-  - 🇮🇹 意大利 | SS | 010
-  - 🇺🇸 美国 | VLESS | 008
-  - 🇳🇱 荷兰 | VLESS | 007
-  - 🇷🇺 俄罗斯 | VLESS | 001
-  - 🇳🇱 荷兰 | VLESS | 008
-  - DIRECT
+  - name: AUTO
+    type: url-test
+    include-all: true
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+  - name: PROXY
+    type: select
+    include-all: true
+    proxies:
+      - AUTO
+      - DIRECT
+  - name: AI
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: YouTube
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: Netflix
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: Telegram
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: Streaming
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: Gaming
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: GitHub
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
+  - name: Apple
+    type: select
+    include-all: true
+    proxies:
+      - DIRECT
+      - PROXY
+  - name: Microsoft
+    type: select
+    include-all: true
+    proxies:
+      - DIRECT
+      - PROXY
+  - name: Bilibili
+    type: select
+    include-all: true
+    proxies:
+      - DIRECT
+      - PROXY
+  - name: Google FCM
+    type: select
+    include-all: true
+    proxies:
+      - PROXY
+      - DIRECT
 rules:
-- GEOIP,CN,DIRECT
-- MATCH,手动选择
+  - GEOIP,private,DIRECT,no-resolve
+  - GEOSITE,private,DIRECT
+  - GEOSITE,category-ai-!cn,AI
+  - GEOSITE,youtube,YouTube
+  - GEOSITE,netflix,Netflix
+  - GEOIP,netflix,Netflix,no-resolve
+  - GEOSITE,telegram,Telegram
+  - GEOIP,telegram,Telegram,no-resolve
+  - GEOSITE,disney,Streaming
+  - GEOSITE,hbo,Streaming
+  - GEOSITE,spotify,Streaming
+  - GEOSITE,tiktok,Streaming
+  - GEOSITE,twitch,Streaming
+  - GEOSITE,primevideo,Streaming
+  - GEOSITE,bahamut,Streaming
+  - GEOSITE,biliintl,Streaming
+  - GEOSITE,dazn,Streaming
+  - GEOSITE,hulu,Streaming
+  - GEOSITE,abema,Streaming
+  - GEOSITE,bbc,Streaming
+  - GEOSITE,dmm,Streaming
+  - GEOSITE,niconico,Streaming
+  - GEOSITE,viu,Streaming
+  - GEOSITE,soundcloud,Streaming
+  - GEOSITE,discoveryplus,Streaming
+  - GEOSITE,epicgames,Gaming
+  - GEOSITE,origin,Gaming
+  - GEOSITE,sony,Gaming
+  - GEOSITE,nintendo,Gaming
+  - GEOSITE,steam,Gaming
+  - GEOSITE,github,GitHub
+  - GEOSITE,apple,Apple
+  - GEOSITE,microsoft,Microsoft
+  - GEOSITE,bilibili,Bilibili
+  - GEOSITE,googlefcm,Google FCM
+  - GEOSITE,geolocation-!cn,PROXY
+  - GEOSITE,cn,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

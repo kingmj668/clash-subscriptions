@@ -1,35 +1,35 @@
-# 台湾节点：10 个源合并跨源去重后按地区分类（本文件 19 个）
-# 只保留台湾/香港/日本/韩国/新加坡五地，美国及其他地区已剔除；同一 server+port+协议只保留第一个
-# 纯节点配置，无分组无规则（使用客户端本地默认分组与规则）；更新时间 2026-12-13 00:13（北京时间）
+# 台湾节点：14 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-13 23:48（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[freeSub] D🔴🇹🇼hos[🤖💬🧩📺]_dokng.com_cf368ab8 | 722ms'
+- name: '[freeSub] D🔴🇹🇼hos[🤖💬🔮📺]_dokng.com_dcf6cb4d | 601ms'
   password: x
-  port: 7119
+  port: 7167
   server: by-us-fmt-5-edge-1.bringyour.com
   tls: true
   type: http
-  username: 06H4KQSBI29CHR78HMFHTGG791LIIHDT5NEJTF6OJ047GSKR5025K3CJB0
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_27a9d57e | 922ms'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  sni: twmoon1-cdn-route.couldflare-cdn.com
+  username: 06H4KP68CICA9JQR2RH41SI0QLE8NPS2HTSABI9P7K07FVI2TN6FP14JJG
+- name: '[freeSub] A🟢🇹🇼res[🔮🧩📺🎵]_dokng.com_ecf87490 | 1545ms'
+  password: x
+  port: 7167
+  server: by-us-fmt-5-edge-3.bringyour.com
   tls: true
   type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: '[freeSub] A🟢🇹🇼res[🤖🧩📺🎵]_dokng.com_afa9ea3b | 2494ms'
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 443
-  server: tw4-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  username: 06H4KP6CJSA442OPFG9VKANMIK7FP6SPBOQN0NGKO1NDNVE6L8EL9QSETC
 - type: anytls
   name: 🇹🇼 中国台湾 | ANYTLS | 001
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: anytls
+  name: 🇹🇼 中国台湾 | ANYTLS | 002
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   password: 0324fbc29561
@@ -39,7 +39,7 @@ proxies:
   skip-cert-verify: true
   client-fingerprint: chrome
 - type: anytls
-  name: 🇹🇼 中国台湾 | ANYTLS | 002
+  name: 🇹🇼 中国台湾 | ANYTLS | 003
   server: vv.woyaosongwaimai.top
   port: 55005
   password: 1366755a-391c-4625-a12b-4237a6e5a5a2
@@ -47,8 +47,15 @@ proxies:
   servername: tw2.jueduibupao.top
   sni: tw2.jueduibupao.top
   skip-cert-verify: true
+- name: 🇹🇼[www.v2nodes.com] trojan-TW-...
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27150
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -56,7 +63,7 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+- name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -72,59 +79,6 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
-  server: hcuvjkl.pmxu.net
-  port: 6613
-  type: mieru
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  multiplexing: MULTIPLEXING_LOW
-  transport: TCP
-  udp: true
-- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2
-  server: mklds1.pmxu.net
-  port: 25105
-  type: mieru
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  multiplexing: MULTIPLEXING_LOW
-  transport: TCP
-  udp: true
-- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3
-  server: hcuvjkl.pmxu.net
-  port: 9619
-  type: mieru
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  multiplexing: MULTIPLEXING_LOW
-  transport: TCP
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 4
-  server: hcuvjkl.pmxu.net
-  port: 9269
-  type: mieru
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  multiplexing: MULTIPLEXING_LOW
-  transport: TCP
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 5
-  server: hcuvjkl.pmxu.net
-  port: 23209
-  type: mieru
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  multiplexing: MULTIPLEXING_LOW
-  transport: TCP
   udp: true
 - type: vless
   name: 🇹🇼TW臺灣丨yoyapai.com
@@ -177,17 +131,10 @@ proxies:
   servername: sky1.tw.fastline0927.com
   sni: sky1.tw.fastline0927.com
   skip-cert-verify: false
-- down: ''
-  fingerprint: ''
-  name: 🇹🇼TW_1|109KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%3A
-  sub_tag: M003-260806
+- name: 🇹🇼 Taiwan 01
   type: hysteria2
-  up: ''
-  udp: true
+  server: 103.115.109.49
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 103.115.109.49
+  skip-cert-verify: true

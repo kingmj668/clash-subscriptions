@@ -1,5 +1,0 @@
-#!name=测试-test-mitm-b
-#!desc=排查用
-
-[MITM]
-hostname = %APPEND% haojia.m.smzdm.com, home.mi.com, homefront.qunar.com, homepage-api.smzdm.com, img.client.10010.com, img.meituan.net, info.mina.mi.com, interface*.music.163.com, ios.sspai.com, iphone.ac.qq.com, iyes.youku.com, jdread-api.jd.com, lop-proxy.jd.com, m-cloud.zhihu.com, m.client.10010.com, m.sd.10086.cn, m.you.163.com, m5-zb.amap.com, m5.amap.com, ma-adx.ctrip.com, mapi.weibo.*, mapi.weibo.com, mbd.baidu.com, mi.gdt.qq.com, mime.baidu.com, mobads.baidu.com, mp.weixin.qq.com, ms.jr.jd.com, napi.ithome.com, new.vip.weibo.cn, newclient.map.baidu.com, otheve.beacon.qq.com, p*.meituan.net, page-info.zhihu.com, pan.baidu.com, peisongapi.meituan.com, r.inews.qq.com, res.xiaojukeji.com, s-api.smzdm.com, s3plus.meituan.net, security.wechat.com, shop-api.retail.mi.com, shopapi.io.mi.com, smsrebuild1.mail.10086.cn, superapp.xgimi.com, support.you.163.com, t1.market.xiaomi.com, tiebac.baidu.com, us.l.qq.com, wap.js.10086.cn, web-render.zhihu.com, weixin110.qq.com, wmapi.meituan.com, www.meituan.com, www.zhihu.com, wxa.wxs.qq.com, zhiyou.m.smzdm.com, zhuanlan.zhihu.com

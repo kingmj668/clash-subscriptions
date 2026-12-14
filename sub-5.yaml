@@ -1,153 +1,408 @@
-# 新加坡节点：48 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-13 23:48（北京时间）
+# 新加坡节点：65 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-14 15:32（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- name: 🇸🇬 [609.4ms +/-1ms] vless-2149593286
+  server: 66.90.116.78
+  port: 443
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+- name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (4) | 126ms'
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  encryption: none
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 541ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 596ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.74
+  server: 149.88.107.74
   type: ss
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 544ms'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
+- name: '[Eternity] 🇸🇬SG-68.183.227.4-0209 | 26.267MB | 598ms'
+  server: 68.183.227.4
+  port: 8080
   type: ss
-- name: '[Eternity] 🇸🇬SG-149.88.106.73-0200 | 37.586MB | 548ms'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: '[Eternity] 🇸🇬SG-149.88.106.73-0200 | 41.991MB | 602ms'
   server: 149.88.106.73
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #1 | 589ms'
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... | 608ms'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.74
+  server: 149.88.106.74
   type: ss
-- name: '[Eternity] 🇸🇬SG-68.183.227.4-0209 | 0.0MB | 712ms'
-  server: 68.183.227.4
-  port: 8080
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇸🇬[www.v2nodes.com] ss-SG-1615... #2 | 613ms'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP | 732ms'
-  server: wokgdap4.509821.xyz
-  port: 32541
-  type: vless
-  uuid: 708865d4-2268-4350-9403-6f8451a03225
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: GILOXPoeqQSp7hRGm0SPkgt0nu39h2sROC1NKo4GNj8
-    short-id: 8a01f2f8c1cf5cec
-  servername: www.hoyoverse.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[ermaozi] 🇸🇬 新加坡 | SGP 4 | 791ms'
-  server: vl.028.node-for-bigairport.com
+- type: trojan
+  name: '[free18] 🇸🇬_新加坡 (4) | 801ms'
+  server: 45.135.228.80
   port: 443
-  type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA
-    short-id: d796e1154e
-  servername: ap-southeast-1.console.aws.amazon.com
-  client-fingerprint: firefox
-  network: tcp
+  password: UX82473651
   udp: true
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🎵🎮]_dokng.com_fcb0bdec | 888ms'
+  tls: true
+  servername: faithful-lemming.otter826.click
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: false
+- name: '[AutoMerge] 新加坡|@ripaojiedian | 847ms'
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '[zhuhaiuk] SG - zhuhai.uk 02 | 938ms'
+  type: hysteria2
+  server: zaobasg.890718.xyz
+  port: 16435
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  sni: zaobasg.890718.xyz
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🧩🎵]_dokng.com_2fb904fa | 997ms'
   port: 8443
   server: 66.42.49.247
   skip-cert-verify: true
   sni: 66.42.49.247
+  sub_tag: R002-260618
   tls: true
   type: http
-- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1084ms'
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] A🟢🇸🇬res[🤖💬🎵]_dokng.com_903162eb | 1003ms'
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- type: vless
+  name: '[free18] 🇸🇬_新加坡 (6) | 1008ms'
+  server: 43.170.8.95
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '[freeSub] D🔴🇸🇬hos_dokng.com_c8c444fd | 1194ms'
   password: c0a34a
   port: 62000
   server: 66.80.2.252
   type: socks5
   username: usereb7d
-- name: '[zhuhaiuk] SG - zhuhai.uk 02 | 1162ms'
-  type: http
-  server: 154.26.139.27
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🎵]_dokng.com_185196af | 1171ms'
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_9bad4c47 | 1227ms'
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
-- name: '[zhuhaiuk] SG - zhuhai.uk | 1385ms'
-  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[freeSub] C🟠🇸🇬hos[🤖💬🔮📺]_dokng.com_47cd6889 | 1279ms'
+  port: 443
   server: 154.26.138.236
-  port: 443
-  tls: true
   skip-cert-verify: true
-- name: '[freeSub] D🔴🇸🇬hos[🤖💬🧩🎵]_dokng.com_96ff8f11 | 3429ms'
-  password: x
-  port: 7173
-  server: by-us-fmt-5-edge-4.bringyour.com
   tls: true
   type: http
-  username: 06H4KQF6AM167B9D5RK750L7OAT50ICDQSR7RBE5U5ANUA066GHQLG9INS
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: '[freeSub] D🔴🇸🇬hos[🤖💬🔮🧩]_dokng.com_e65909ac | 1903ms'
   port: 443
-  server: 54.151.210.160
+  server: 154.26.139.27
   skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
+  tls: true
+  type: http
+- name: 🇸🇬 新加坡 | VLESS | 001
+  type: vless
+  server: 104.17.3.81
+  port: 443
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  udp: true
+  tls: true
+  servername: nautica-cff.kloningstrife002.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /138.2.74.219-28616
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+- name: 🇸🇬 新加坡 | SS | 001
+  type: ss
+  server: 68.183.235.122
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VMESS | 001
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇸🇬 新加坡 | VMESS | 002
+  type: vmess
+  server: 149.88.23.202
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 004
+  type: ss
+  server: 68.183.227.45
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 005
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 007
+  type: ss
+  server: 172.237.73.233
+  port: 1081
+  cipher: chacha20-ietf-poly1305
+  password: -W2B5aIckISJpMBMz-NaTw
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 008
+  type: ss
+  server: 68.183.235.240
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VLESS | 002
+  type: vless
+  server: 66.90.116.135
+  port: 443
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- name: 🇸🇬 新加坡 | SS | 011
+  type: ss
+  server: 128.199.172.224
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 013
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VLESS | 005
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇸🇬 新加坡 | VMESS | 027
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇸🇬 新加坡 | SS | 014
+  type: ss
+  server: 128.1.186.73
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VLESS | 010
+  type: vless
+  server: 43.163.97.118
+  port: 8443
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+- name: 🇸🇬 新加坡 | SS | 015
+  type: ss
+  server: 128.1.186.132
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | HYSTERIA2 | 002
   type: hysteria2
-- name: 🇸🇬[www.v2nodes.com] vless-SG
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
+  server: 138.2.73.238
+  port: 50160
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | VLESS | 034
   type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG #1'
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
+  server: 163.128.98.245
+  port: 443
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+- name: 🇸🇬 新加坡 | VLESS | 041
   type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
+  server: 163.128.99.186
+  port: 443
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  network: raw
+- name: 🇸🇬 新加坡 | VLESS | 042
   type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
-    path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG #3'
+  server: 163.128.98.104
+  port: 443
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+- name: 🇸🇬 新加坡 | HYSTERIA2 | 006
+  type: hysteria2
+  server: 13.212.58.68
+  port: 443
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  sni: vpn-sg-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | VLESS | 065
+  type: vless
+  server: 103.106.229.177
+  port: 21004
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+- name: 🇸🇬 新加坡 | VLESS | 066
+  type: vless
+  server: 103.106.229.177
+  port: 21002
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+- name: 🇸🇬 新加坡 | VLESS | 068
+  type: vless
+  server: 103.106.229.177
+  port: 21003
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+- name: 🇸🇬 新加坡 | VLESS | 071
+  type: vless
+  server: 103.106.229.177
+  port: 21001
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+- name: 🇸🇬 新加坡 | HYSTERIA2 | 009
+  type: hysteria2
+  server: 31.56.184.37
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  sni: sin.wolfrzb.com
+- name: '🇸🇬[www.v2nodes.com] vless-SG #2'
   network: ws
-  port: 2053
-  server: 162.159.236.234
+  port: 2083
+  server: 162.159.158.225
   servername: jghj-4yv.pages.dev
   tls: true
   type: vless
@@ -155,46 +410,8 @@ proxies:
   ws-opts:
     headers:
       Host: jghj-4yv.pages.dev
-    path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-- alpn:
-  - http/1.1
-  name: '🇸🇬[www.v2nodes.com] vless-SG #4'
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  tls: true
-  type: vless
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  ws-opts:
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-    path: /9BozNyvQ8VdRvsYX?ed=2560fp=unsafe
-- name: 🇸🇬[www.v2nodes.com] vless-SG-5...
-  network: ws
-  port: 443
-  server: 172.64.150.18
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  tls: true
-  type: vless
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  ws-opts:
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-    path: /?edfp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  network: ws
-  port: 2096
-  server: 104.26.14.111
-  servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-  tls: true
-  type: vless
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  ws-opts:
-    headers:
-      Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-    path: /novels/torrent/teacher/pasargadcofp=firefox
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+    path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -218,6 +435,38 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
+- name: 🇸🇬SG-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.151.210.160
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬[www.v2nodes.com] vless-SG #3'
+  network: ws
+  port: 2053
+  server: 162.159.236.234
+  servername: jghj-4yv.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
+- name: 🇸🇬[www.v2nodes.com] vless-SG-5...
+  network: ws
+  port: 443
+  server: 172.64.150.18
+  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  tls: true
+  type: vless
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  ws-opts:
+    headers:
+      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
+    path: /?edfp=chrome
 - auth: WYkP20f6ry2XbFsvQV1T4PPR
   name: 新加坡2|@ripaojiedian
   password: WYkP20f6ry2XbFsvQV1T4PPR
@@ -228,16 +477,23 @@ proxies:
   tls: false
   type: hysteria2
   udp: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: starlink-fsg7.6send.com
+- name: 🇸🇬 新加坡 | SGP
+  server: wxkkglrzhl7wfb4u.59e03efe.e.yuetong.online
   port: 443
-  type: hysteria2
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP 3
-  server: 47.129.229.166
+  type: vless
+  uuid: 77a231ec-7212-460d-a1c3-f003866fea09
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7HzTSIyUPo_W9gqNaJzeJpwdu6wgVlSqVSeQ51MhpXs
+    short-id: a46042f0
+  servername: www.singtel.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡 | SGP 2
+  server: 54.169.33.199
   port: 443
   type: vless
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -246,44 +502,56 @@ proxies:
   reality-opts:
     public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
     short-id: 819a87bf1651bf44
-  servername: fdmanager.aero
+  servername: task.tunai.io
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇸🇬 新加坡 | SGP 5
-  server: starlink-fsg3.6send.com
-  port: 443
-  type: hysteria2
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  auth: IhxAvkqJjKQvKDeV3VRlGOwd
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP 6
-  server: 47.129.229.166
-  port: 443
-  type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  sni: www.bing.com
-  skip-cert-verify: true
 - type: vless
-  name: 新加坡
-  server: 43.170.8.95
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  name: 🇸🇬_新加坡 (5)
+  server: 18.142.116.139
+  port: 30814
+  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
+  servername: www.tue.nl
+  sni: www.tue.nl
   skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇸🇬SG-8.222.172.146-1185 | 3.055MB
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
+    short-id: 35e0273c5d256abb
+- type: vless
+  name: 🇸🇬_新加坡 (7)
+  server: 18.142.116.139
+  port: 38709
+  uuid: 4ac6c633-1553-48cd-8638-58ffbb73cb3b
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.tue.nl
+  sni: www.tue.nl
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: cv23j5RQKJBa72H9O_Ui-yWvKJ5TeSf08gmqIYJ2JG0
+    short-id: 35e0273c5d256abb
+- type: vless
+  name: 🇸🇬_新加坡 (8)
+  server: 107.149.188.44
+  port: 443
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+- name: 🇸🇬SG-8.222.172.146-1185 | 0.48MB
   server: 8.222.172.146
   port: 54327
   type: vmess
@@ -401,33 +669,6 @@ proxies:
     path: /vless
     headers:
       Host: xray-c02-3pkt1e.cranl.net
-- name: 🇸🇬SG_3|287KB/s|M003-260806 [249cb10d59ee]
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 627
-  server: 142.91.101.39
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 60895c89-44ea-41ec-bbde-f016f95b7635
-  ws-opts:
-    headers:
-      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.101 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-  packet-encoding: xudp
-  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
-- name: 🇸🇬SG_1|165KB/s|A004-260618 [7f1746c4ae6d]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.235.240
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - name: 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
   network: ws
   port: 8080
@@ -461,66 +702,3 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇸🇬 新加坡|@ripaojiedian
-  server: 107.149.188.172
-  port: 443
-  type: vless
-  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬 Singapore 01
-  type: hysteria2
-  server: 138.2.73.238
-  port: 50160
-  password: f87376e17da040ed04c9665ce8972930
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇸🇬 Singapore 03
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: 🇸🇬 Singapore 07
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-- name: 🇸🇬 Singapore 19
-  type: ss
-  server: 128.1.186.132
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇸🇬 Singapore 21
-  type: ss
-  server: 68.183.227.236
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇸🇬 Singapore 23
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com

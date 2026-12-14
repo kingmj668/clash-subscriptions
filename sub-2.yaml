@@ -1,69 +1,266 @@
-# 香港节点：36 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-13 23:48（北京时间）
+# 香港节点：53 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-14 15:32（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[zhuhaiuk] HK - zhuhai.uk 02 | 837ms'
-  type: http
-  server: 202.85.53.25
+- name: '[freeSub] C🟠🇭🇰hos[🧩📺🎵🎞️]_dokng.com_ac343ff4 | 572ms'
+  port: 56045
+  server: 156.226.168.118
+  type: vless
+  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+- type: vless
+  name: '[free18] 🇭🇰_香港 (2) | 768ms'
+  server: 9e5f5c4b-tomdc0-tpolhi-1rgxu.hk2.hyhuawei.com
   port: 443
+  uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+  udp: true
   tls: true
-  skip-cert-verify: true
-- name: '[zhuhaiuk] HK - zhuhai.uk | 879ms'
-  type: http
+  servername: download.windowsupdate.com
+  sni: download.windowsupdate.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+- type: vless
+  name: '[free18] 🇭🇰_香港 | 775ms'
+  server: 3ae7b69c-toq2o0-tpolhi-1rgxu.hk2.hyhuawei.com
+  port: 443
+  uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+  udp: true
+  tls: true
+  servername: download.windowsupdate.com
+  sni: download.windowsupdate.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+- type: vless
+  name: '[free18] 🇭🇰_香港 (3) | 797ms'
+  server: fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com
+  port: 22612
+  uuid: 874c5e39-3a9d-44c4-bc3e-8425e798adc8
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  sni: www.cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: aCMX1OLSOnNbaZoo6IIW6K93jMjCWaJRyJu1gOw-ig8
+    short-id: 4654f9b4
+- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_bb1eb5fb | 986ms'
+  port: 443
   server: fan.240104.xyz
-  port: 443
-  tls: true
-  sni: fan.240104.xyz
   skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 918ms'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- name: '[freeSub] C🟠🇭🇰hos_dokng.com_77cc46e4 | 977ms'
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
-- name: '[freeSub] D🔴🇭🇰hos_dokng.com_f050c4a1 | 1055ms'
+  sni: fan.240104.xyz
+  tls: true
+  type: http
+- name: '[roosterkid] 🇭🇰[openproxylist.com] vmess-HK | 1018ms'
+  type: vmess
+  server: 156.245.232.239
+  port: 35043
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+- name: '[freeSub] D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_6624eea7 | 1161ms'
+  port: 443
+  server: 202.85.53.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[freeSub] D🔴🇭🇰hos[📺]_dokng.com_f050c4a1 | 1166ms'
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   type: socks5
   username: socks
-- name: '[Eternity] 🇭🇰HK-156.245.232.239-0275 | 0.009MB | 2291ms'
-  server: 156.245.232.239
-  port: 35043
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇭🇰[www.v2nodes.com] ss-HK-1625... #1 | 1277ms'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- name: '[ermaozi] ProxyPool | 🇭🇰 香港 | HKG 2 | 2032ms'
+  server: 47.86.90.31
+  port: 443
   type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   alterId: 0
   cipher: auto
-  tls: false
-  skip-cert-verify: false
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   network: ws
   ws-opts:
-    path: /
-- type: vless
-  name: '[free18] 香港 (5) | 3038ms'
-  server: 103.219.195.65
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+  udp: true
+- name: '[freeSub] D🔴🇭🇰hos[🤖💬🔮🧩]_dokng.com_31b99b49 | 2493ms'
+  port: 20000
+  server: 183.60.148.6
+  type: socks5
+- type: vmess
+  name: '[free18] 🇭🇰_香港 (4) | 3461ms'
+  server: bywxdhirqkjj8xaz.v.3dns.vip
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
+  cipher: auto
+  alterId: 0
   udp: true
   tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
   skip-cert-verify: false
-  client-fingerprint: unsafe
   network: ws
   ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+    path: /ws-vmess
+- name: 🇭🇰 中国香港 | VLESS | 001
+  type: vless
+  server: 154.36.144.92
+  port: 29935
+  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  udp: true
+- name: 🇭🇰 中国香港 | VLESS | 002
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 001
+  type: hysteria2
+  server: 202.146.222.174
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 002
+  type: hysteria2
+  server: 202.146.222.29
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | VLESS | 003
+  type: vless
+  server: 156.226.168.221
+  port: 35193
+  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+    short-id: e8daed2d
+  network: raw
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 019
+  type: hysteria2
+  server: 202.146.222.89
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 031
+  type: hysteria2
+  server: 202.146.222.54
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 082
+  type: hysteria2
+  server: 31.57.248.176
+  port: 50160
+  password: b0917015b656b3dd2286b5633af0c5c1
+  sni: 31.57.248.176
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | TROJAN | 001
+  type: trojan
+  server: peaceful-lamprey.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+- name: 🇭🇰 中国香港 | TROJAN | 002
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- type: anytls
+  name: 🇭🇰 中国香港 | ANYTLS | 001
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 090
+  type: hysteria2
+  server: 192.253.229.199
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | HYSTERIA2 | 091
+  type: hysteria2
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 | VLESS | 006
+  server: 8.210.92.38
+  port: 443
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- type: anytls
+  name: 🇭🇰 中国香港 | ANYTLS | 002
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 | VLESS | 007
+  type: vless
+  server: 191.223.39.187
+  port: 443
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
 - client-fingerprint: chrome
   name: 🇭🇰[www.v2nodes.com] vless-HK
   network: ws
@@ -97,24 +294,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰 香港 | HKG
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
-  udp: true
 - name: 🇭🇰 香港 | HKG 2
   password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
   port: 55102
@@ -122,13 +301,86 @@ proxies:
   skip-cert-verify: true
   sni: atlhk2.jueduibupao.top
   type: anytls
-- name: ProxyPool | 🇭🇰 香港 | HKG
-  server: 56481.df6h451rh.xin
-  port: 443
-  type: anytls
-  password: 2902c46c8493
-  sni: images.ctfassets.net
-  skip-cert-verify: true
+- type: vless
+  name: 🇭🇰_香港 (8)
+  server: 8.217.149.233
+  port: 39738
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-prd2m2.pages.dev
+  sni: senflarelink-node-prd2m2.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-prd2m2.pages.dev
+- type: vless
+  name: 🇭🇰_香港 (9)
+  server: 38.207.133.36
+  port: 14391
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-5vjkch.pages.dev
+  sni: senflarelink-node-5vjkch.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-5vjkch.pages.dev
+- type: vless
+  name: 🇭🇰_香港 (10)
+  server: 38.207.133.163
+  port: 17989
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-qw2rht.pages.dev
+  sni: senflarelink-node-qw2rht.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-qw2rht.pages.dev
+- type: vless
+  name: 🇭🇰_香港 (11)
+  server: 43.229.154.227
+  port: 51827
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-usld9z.pages.dev
+  sni: senflarelink-node-usld9z.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-usld9z.pages.dev
+- type: vless
+  name: 🇭🇰_香港 (12)
+  server: 47.242.145.136
+  port: 8001
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  udp: true
+  tls: true
+  servername: senflarelink-node-msva3j.pages.dev
+  sni: senflarelink-node-msva3j.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-msva3j.pages.dev
 - type: vless
   name: 🇭🇰HK香港丨yoyapai.com (3)
   server: 91.193.58.209
@@ -302,44 +554,7 @@ proxies:
   servername: hk.catxstar.com
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇭🇰 香港|@ripaojiedian
-  server: 191.223.39.246
-  port: 443
-  type: vless
-  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
 - name: 🇭🇰 Hong Kong 01
-  type: hysteria2
-  server: 202.146.222.174
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
-  skip-cert-verify: true
-- name: 🇭🇰 Hong Kong 02
-  type: hysteria2
-  server: 202.146.222.29
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: httpst.mewangcai2
-  skip-cert-verify: true
-- name: 🇭🇰 Hong Kong 04
-  type: hysteria2
-  server: vpn-hk-004.fastervpn.world
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 Hong Kong 08
   type: hysteria2
   server: 24.233.8.109
   port: 443
@@ -348,13 +563,6 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: c8827ab99e316c5bd414e21afa915ddf
-- name: 🇭🇰 Hong Kong 09
-  type: hysteria2
-  server: 202.146.222.89
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
-  skip-cert-verify: true
 - name: 🇭🇰 Hong Kong 13
   type: hysteria2
   server: 152.32.254.68
@@ -363,10 +571,3 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 Hong Kong 15
-  type: hysteria2
-  server: 202.146.222.54
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true

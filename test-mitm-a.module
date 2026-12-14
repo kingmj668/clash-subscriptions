@@ -1,5 +1,0 @@
-#!name=测试-test-mitm-a
-#!desc=排查用
-
-[MITM]
-hostname = %APPEND% *.api.weibo.*, *.umetrip.com, *.uve.weibo.com, *.xiaohongshu.com, *.xmcdn.*, *cupid.iqiyi.com, acs.m.goofish.com, acs.m.taobao.com, acs4miniapp-inner.m.taobao.com, ad.12306.cn, ad.cj.sina.cn, adm.10jqka.com.cn, adpai.thepaper.cn, afd.baidu.com, ai.amap.com, amap-aos-info-nogw.amap.com, api.cloud.189.cn, api.coolapk.com, api.douban.com, api.gameplus.qq.com, api.jr.mi.com, api.m.jd.com, api.m.mi.com, api.smart.jd.com, api.weibo.*, api.weibo.cn, api.xueqiu.com, api.yangkeduo.com, api.zhihu.com, app-api.smzdm.com, app.mval.qq.com, appconf.mail.163.com, appwk.baidu.com, baike-api.smzdm.com, bdsp-x.jd.com, bgw.xinyue.qq.com, boot.biz.weibo.com, center.amap.com, choicegw2.eastmoney.com, client.app.coc.10086.cn, client.mail.163.com, client.qunar.com, comapi.reader.qq.com, commontgw.reader.qq.com, djcapp.game.qq.com, dsp-x.jd.com, elemecdn.com, emdcad*.eastmoney.com, flowplus.meituan.net, ftapi.10jqka.com.cn, fuss10.elemecdn.com, g-acs.m.goofish.com, gateway.36kr.com, gd.10086.cn, goblin.hupu.com, guide-acs.m.taobao.com, gx.10086.cn, haojia-api.smzdm.com

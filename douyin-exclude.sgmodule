@@ -3,4 +3,4 @@
 #!author=Xiang
 
 [MITM]
-hostname = %APPEND% -*.douyin.com, -*.iesdouyin.com, -*.amemv.com, -*.snssdk.com, -*.douyinvod.com, -*.douyinpic.com, -*.byteimg.com, -*.bytedance.com, -*.zijieapi.com, -*.byteapi.com, -*.pstatp.com, -*.toutiao.com, -*.ixigua.com, -*.huoshan.com, -*.volcengine.com, -*.bdurl.net, -*.bytecdn.cn, -*.douyincdn.com, -*-*.douyinstatic.com, -*.pangolin-sdk-toutiao.com, -beta-luna.douyin.com, -tnc*-*.zijieapi.com
+hostname = %APPEND% -*.douyin.com, -*.iesdouyin.com, -*.amemv.com, -*.snssdk.com, -*.douyinvod.com, -*.douyinpic.com, -*.byteimg.com, -*.bytedance.com, -*.zijieapi.com, -*.byteapi.com, -*.pstatp.com, -*.toutiao.com, -*.ixigua.com, -*.huoshan.com, -*.volcengine.com, -*.bdurl.net, -*.bytecdn.cn, -*.douyincdn.com, -*.douyinstatic.com, -*.pangolin-sdk-toutiao.com, -beta-luna.douyin.com, -tnc*-*.zijieapi.com

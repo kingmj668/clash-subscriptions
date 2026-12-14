@@ -1,0 +1,5 @@
+#!name=测试-一个域名
+#!desc=排查用
+
+[MITM]
+hostname = %APPEND% example.com

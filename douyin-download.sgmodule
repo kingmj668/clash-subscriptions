@@ -1,9 +1,9 @@
 #!name=抖音下载解锁
-#!desc=抖音视频无水印保存 + 解除下载限制。只处理作品详情接口, 不碰信息流。需开启 HTTPS 解密并信任证书。
+#!desc=抖音视频无水印保存 + 解除下载限制。只解密 aweme.snssdk.com 一个域名, 只处理作品详情接口。需开启 HTTPS 解密并信任证书。
 #!author=Xiang
 
 [Script]
-抖音下载解锁 = type=http-response, pattern=^https?://[^/]*(douyin|iesdouyin|amemv|snssdk)\.com/aweme/v1/(web/)?(aweme/detail|note)/, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/douyin-download.js
+抖音下载解锁 = type=http-response, pattern=^https?://aweme\.snssdk\.com/aweme/v1/(web/)?(aweme/detail|note)/, requires-body=true, timeout=10, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/douyin-download.js
 
 [MITM]
-hostname = %APPEND% *.douyin.com, *.iesdouyin.com, *.amemv.com, aweme.snssdk.com
+hostname = %APPEND% aweme.snssdk.com

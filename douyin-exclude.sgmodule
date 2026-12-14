@@ -1,0 +1,6 @@
+#!name=抖音不解密
+#!desc=把抖音域名排除出 HTTPS 解密范围, 解决开解密后抖音刷新不了。代价: 抖音下载解锁模块同时失效。
+#!author=Xiang
+
+[MITM]
+hostname = %APPEND% -*.douyin.com, -*.iesdouyin.com, -*.amemv.com, -*.snssdk.com, -*.douyinvod.com, -*.douyinpic.com, -*.byteimg.com, -*.bytedance.com

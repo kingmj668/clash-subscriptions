@@ -1,25 +1,10 @@
-# 新加坡节点：65 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-14 15:32（北京时间）
+# 新加坡节点：66 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-15 10:05（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇬 [609.4ms +/-1ms] vless-2149593286
-  server: 66.90.116.78
-  port: 443
-  type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
 - name: '[roosterkid] 🇸🇬[openproxylist.com] vless-SG (4) | 126ms'
   type: vless
   server: www.gov.se
@@ -71,6 +56,13 @@ proxies:
   servername: faithful-lemming.otter826.click
   sni: faithful-lemming.otter826.click
   skip-cert-verify: false
+- name: 🇸🇬 新加坡 | HYSTERIA2 | 002
+  type: hysteria2
+  server: 66.90.116.144
+  port: 443
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  sni: app.streamru30.net
+  skip-cert-verify: true
 - name: '[AutoMerge] 新加坡|@ripaojiedian | 847ms'
   network: tcp
   password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
@@ -86,6 +78,21 @@ proxies:
   port: 16435
   password: dca14e9f-0501-4b65-b740-b801c09fd80c
   sni: zaobasg.890718.xyz
+- type: vless
+  name: '[free18] 🇸🇬_新加坡 | 977ms'
+  server: 66.90.116.78
+  port: 443
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
 - name: '[freeSub] D🔴🇸🇬hos[🤖💬🧩🎵]_dokng.com_2fb904fa | 997ms'
   port: 8443
   server: 66.42.49.247
@@ -149,27 +156,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇸🇬 新加坡 | VLESS | 001
-  type: vless
-  server: 104.17.3.81
-  port: 443
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  udp: true
-  tls: true
-  servername: nautica-cff.kloningstrife002.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- name: 🇸🇬 新加坡 | SS | 001
-  type: ss
-  server: 68.183.235.122
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
 - name: 🇸🇬 新加坡 | VMESS | 001
   type: vmess
   server: 149.88.23.207
@@ -178,7 +164,28 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: 🇸🇬 新加坡 | VMESS | 002
+- name: 🇸🇬 新加坡 | SS | 002
+  type: ss
+  server: 68.183.227.236
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 003
+  type: ss
+  server: 68.183.235.240
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | SS | 004
+  type: ss
+  server: 68.183.235.122
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VMESS | 007
   type: vmess
   server: 149.88.23.202
   port: 18000
@@ -186,62 +193,28 @@ proxies:
   alterId: 0
   cipher: auto
   udp: true
-- name: 🇸🇬 新加坡 | SS | 004
+- name: 🇸🇬 新加坡 | SS | 007
   type: ss
   server: 68.183.227.45
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 🇸🇬 新加坡 | SS | 005
+- name: 🇸🇬 新加坡 | SS | 009
   type: ss
   server: 129.150.59.74
   port: 14384
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
   udp: true
-- name: 🇸🇬 新加坡 | SS | 007
+- name: 🇸🇬 新加坡 | SS | 010
   type: ss
-  server: 172.237.73.233
-  port: 1081
-  cipher: chacha20-ietf-poly1305
-  password: -W2B5aIckISJpMBMz-NaTw
-  udp: true
-- name: 🇸🇬 新加坡 | SS | 008
-  type: ss
-  server: 68.183.235.240
+  server: 128.1.186.132
   port: 8080
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
   udp: true
-- name: 🇸🇬 新加坡 | VLESS | 002
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-- name: 🇸🇬 新加坡 | SS | 011
-  type: ss
-  server: 128.199.172.224
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇸🇬 新加坡 | SS | 013
-  type: ss
-  server: 68.183.227.236
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇸🇬 新加坡 | VLESS | 005
+- name: 🇸🇬 新加坡 | VLESS | 001
   type: vless
   server: 149.88.106.72
   port: 52014
@@ -254,7 +227,27 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: 🇸🇬 新加坡 | VMESS | 027
+- name: 🇸🇬 新加坡 | SS | 011
+  type: ss
+  server: 128.1.186.73
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: 🇸🇬 新加坡 | VLESS | 008
+  type: vless
+  server: 43.163.97.118
+  port: 8443
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+- name: 🇸🇬 新加坡 | VMESS | 023
   type: vmess
   server: 149.88.107.51
   port: 1270
@@ -264,41 +257,88 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 | SS | 014
-  type: ss
-  server: 128.1.186.73
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇸🇬 新加坡 | VLESS | 010
+- name: 🇸🇬 新加坡 | VLESS | 038
   type: vless
-  server: 43.163.97.118
-  port: 8443
-  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
+  server: 66.90.116.135
+  port: 443
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- name: 🇸🇬 新加坡 | HYSTERIA2 | 001
+  type: hysteria2
+  server: 138.2.73.238
+  port: 50160
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com,sg
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | VLESS | 045
+  type: vless
+  server: 163.128.98.104
+  port: 443
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
   udp: true
   flow: xtls-rprx-vision
   tls: true
   servername: www.apple.com
   client-fingerprint: random
   reality-opts:
-    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
-    short-id: 0123456789abcdef
-- name: 🇸🇬 新加坡 | SS | 015
-  type: ss
-  server: 128.1.186.132
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+- name: 🇸🇬 新加坡 | VLESS | 047
+  type: vless
+  server: 103.106.229.177
+  port: 21001
+  uuid: 67952583-8572-42e1-943d-0602794f885b
   udp: true
-- name: 🇸🇬 新加坡 | HYSTERIA2 | 002
-  type: hysteria2
-  server: 138.2.73.238
-  port: 50160
-  password: f87376e17da040ed04c9665ce8972930
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | VLESS | 034
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+- name: 🇸🇬 新加坡 | VLESS | 048
+  type: vless
+  server: 103.106.229.177
+  port: 21004
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: 4e0418d648f86141
+- name: 🇸🇬 新加坡 | VLESS | 049
+  type: vless
+  server: 103.106.229.177
+  port: 21002
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: d9a6b52e98121db2
+- name: 🇸🇬 新加坡 | VLESS | 050
+  type: vless
+  server: 103.106.229.177
+  port: 21003
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+- name: 🇸🇬 新加坡 | VLESS | 065
   type: vless
   server: 163.128.98.245
   port: 443
@@ -307,11 +347,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: safari
   reality-opts:
     public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
     short-id: f85930b7b7fd1b57
-- name: 🇸🇬 新加坡 | VLESS | 041
+- name: 🇸🇬 新加坡 | VLESS | 072
   type: vless
   server: 163.128.99.186
   port: 443
@@ -325,80 +365,53 @@ proxies:
     public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
     short-id: 52cec7b7cc6880ad
   network: raw
-- name: 🇸🇬 新加坡 | VLESS | 042
-  type: vless
-  server: 163.128.98.104
-  port: 443
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+- name: 🇸🇬 新加坡 | VMESS | 027
+  type: vmess
+  server: 8.222.172.146
+  port: 54327
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
   udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-- name: 🇸🇬 新加坡 | HYSTERIA2 | 006
-  type: hysteria2
-  server: 13.212.58.68
-  port: 443
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  sni: vpn-sg-001.fastervpn.world
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | VLESS | 065
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+- name: 🇸🇬 新加坡 | VLESS | 087
   type: vless
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-- name: 🇸🇬 新加坡 | VLESS | 066
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇸🇬 新加坡 | VLESS | 091
   type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  server: 170.114.46.6
+  port: 80
+  uuid: cac6ec8f-99f0-44c5-814f-2f3f65e4db74
   udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
-- name: 🇸🇬 新加坡 | VLESS | 068
+  network: ws
+  ws-opts:
+    path: /dula
+    headers:
+      Host: speed.dulacloud.store
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
   type: vless
-  server: 103.106.229.177
-  port: 21003
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-- name: 🇸🇬 新加坡 | VLESS | 071
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-- name: 🇸🇬 新加坡 | HYSTERIA2 | 009
-  type: hysteria2
-  server: 31.56.184.37
-  port: 37447
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  sni: sin.wolfrzb.com
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
 - name: '🇸🇬[www.v2nodes.com] vless-SG #2'
   network: ws
   port: 2083
@@ -411,7 +424,48 @@ proxies:
     headers:
       Host: jghj-4yv.pages.dev
     path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-5...
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: cf.090227.xyz
+  servername: senflarelink-node-uhc0gl.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-uhc0gl.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: store.ubi.com
+  servername: senflarelink-node-pdq82z.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-pdq82z.pages.dev
+    path: /
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #4'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -423,7 +477,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: '123456'
   port: 2096
@@ -435,76 +489,114 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: 🇸🇬SG-🚀@VPNine1
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: cf.008500.xyz
+  servername: senflarelink-node-s7a3wx.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-s7a3wx.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: mfa.gov.ua
+  servername: senflarelink-node-xir7tw.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-xir7tw.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 20.6.11.38
+  servername: senflarelink-node-irfn69.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-irfn69.pages.dev
+    path: /
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #6'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 54.151.210.160
+  server: 13.212.88.115
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '🇸🇬[www.v2nodes.com] vless-SG #3'
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #7'
   network: ws
-  port: 2053
-  server: 162.159.236.234
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: jghj-4yv.pages.dev
-    path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
-- name: 🇸🇬[www.v2nodes.com] vless-SG-5...
-  network: ws
+  packet-encoding: xudp
   port: 443
-  server: 172.64.150.18
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
+  server: 172.64.159.204
+  servername: senflarelink-node-85obl8.pages.dev
   tls: true
   type: vless
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  ws-opts:
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-    path: /?edfp=chrome
-- auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: 新加坡2|@ripaojiedian
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  port: 50000
-  server: 13.214.136.57
-  skip-cert-verify: true
-  sni: sg-transit-2.nebulacloud.win
-  tls: false
-  type: hysteria2
   udp: true
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
+  ws-opts:
+    headers:
+      Host: senflarelink-node-85obl8.pages.dev
+    path: /
 - name: 🇸🇬 新加坡 | SGP
-  server: wxkkglrzhl7wfb4u.59e03efe.e.yuetong.online
+  server: cf.877774.xyz
   port: 443
   type: vless
-  uuid: 77a231ec-7212-460d-a1c3-f003866fea09
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   tls: true
   packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7HzTSIyUPo_W9gqNaJzeJpwdu6wgVlSqVSeQ51MhpXs
-    short-id: a46042f0
-  servername: www.singtel.com
+  servername: senflarelink-node-e9q9ny.pages.dev
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-e9q9ny.pages.dev
   udp: true
 - name: 🇸🇬 新加坡 | SGP 2
-  server: 54.169.33.199
+  server: 54.254.60.182
+  port: 443
+  type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 | SGP 3
+  server: sub.danfeng.eu.org
   port: 443
   type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  servername: task.tunai.io
+  packet-encoding: xudp
+  servername: senflarelink-node-usld9z.pages.dev
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-usld9z.pages.dev
   udp: true
 - type: vless
   name: 🇸🇬_新加坡 (5)
@@ -551,20 +643,6 @@ proxies:
   reality-opts:
     public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
     short-id: d775f62d2182fd20
-- name: 🇸🇬SG-8.222.172.146-1185 | 0.48MB
-  server: 8.222.172.146
-  port: 54327
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 8.222.172.146
 - name: 🇸🇬SG-15.235.147.186-0115 | 0.0MB
   server: 15.235.147.186
   port: 80
@@ -579,126 +657,65 @@ proxies:
     path: /
     headers:
       Host: 15.235.147.186
-- type: vmess
-  name: 🇸🇬 SG新加坡
-  server: 2001:bc8:32d7:225::3
-  port: 55009
-  uuid: cd80d0a4-a8ef-4492-b956-da82a6cecaf9
-  cipher: auto
+- name: 🇸🇬 新加坡|@ripaojiedian
+  server: 178.83.114.96
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /0zNW56sF
-- type: vless
-  name: 🇸🇬SG新加坡丨yoyapai.com
-  server: 103.25.202.102
-  port: 443
-  uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
-  udp: true
+  cipher: auto
   tls: true
-  servername: asia.csmaster.site
-  sni: asia.csmaster.site
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: asia.csmaster.site
-- type: vless
-  name: 🇸🇬SG新加坡丨yoyapai.com (2)
-  server: 104.21.28.176
-  port: 443
-  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
+- name: 🇸🇬 新加坡2|@ripaojiedian
+  server: 178.83.114.62
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Singapore1
-    headers:
-      Host: sg.lovehk.xyz
-- type: vless
-  name: SG新加坡(mibei77.com 米贝节点分享)
-  server: 161.118.227.139
-  port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  skip-cert-verify: true
+  servername: xmfhlpy.com
   udp: true
-  tls: true
-  servername: senflarelink-node-m3bfbn.pages.dev
-  sni: senflarelink-node-m3bfbn.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-- type: vless
-  name: SG新加坡(mibei77.com 米贝节点分享) (2)
-  server: xray-bzvhnc.cranl.net
-  port: 443
-  uuid: 3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07
-  udp: true
-  tls: true
-  servername: xray-bzvhnc.cranl.net
-  sni: xray-bzvhnc.cranl.net
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-bzvhnc.cranl.net
-- type: vless
-  name: SG新加坡(mibei77.com 米贝节点分享) (3)
-  server: xray-c02-3pkt1e.cranl.net
-  port: 443
-  uuid: 7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370
-  udp: true
-  tls: true
-  servername: xray-c02-3pkt1e.cranl.net
-  sni: xray-c02-3pkt1e.cranl.net
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-c02-3pkt1e.cranl.net
-- name: 🇸🇬SG_4|185KB/s|A004-260618 [d205b61fe5de]
-  network: ws
-  port: 8080
-  server: 104.18.33.45
-  sub_tag: A004-260618
+- name: SG | 104.28.158.150 | [OpenRay] 🇸🇬SG-63 | https://t.me/danhiil
   type: vless
+  server: 142.91.101.39
+  port: 627
+  uuid: 632b49e9-53ca-4a89-93f8-68c936a7d205
   udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.110 Safari/537.36
-    path: /
-  xudp: true
-  packet-encoding: xudp
-- type: vless
-  name: 🇸🇬_SG_新加坡_IPV4
-  server: 172.104.186.185
-  port: 443
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
   tls: true
-  servername: itunes.apple.com
-  sni: itunes.apple.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
   network: ws
   ws-opts:
-    path: /ws
+    path: /@Marisa_kristifp=chrome
     headers:
-      Host: itunes.apple.com
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: SG | 104.28.162.172 | [OpenRay] 🇸🇬SG-44 | https://t.me/danhiil
+  type: vless
+  server: 185.220.68.226
+  port: 20205
+  uuid: 282733b7-3cd4-4fa3-b6bd-beff60052f31
+  udp: true
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: PT | 104.28.154.46 | [OpenRay] 🇸🇬SG-47 | https://t.me/danhiil
+  type: trojan
+  server: 194.9.62.42
+  port: 8443
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  udp: true
+  sni: likejennie.pages.dev
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: likejennie.pages.dev

@@ -1,5 +1,6 @@
-// 淘宝比价（历史价格）- Surge/Clash 模块脚本
+// 淘宝比价（历史价格）- Surge/Clash 模块脚本（诊断版）
 // 拦截淘宝商品详情接口，提取商品ID，查询慢慢买历史价格，弹窗显示。
+// 诊断版：只要被触发就先弹诊断通知，不静默退出；确认能触发后去掉诊断。
 // 数据源：慢慢买 apapia-history（匿名接口，可能因IP/频控要求登录，失败会弹窗说明）
 
 (function () {
@@ -12,26 +13,40 @@
   try {
     var body = ($response && $response.body) || "";
     var url = ($request && $request.url) || "";
+    var reqBody = ($request && $request.body) || "";
 
-    // 提取商品ID：优先 JSON 字段，其次 URL 参数
+    // 接口名（诊断用）：从 URL 里取 mtop.xxx
+    var apiMatch = url.match(/mtop\.taobao\.detail\.[\w.]+/);
+    var apiName = apiMatch ? apiMatch[0] : "(未知接口)";
+    var hostMatch = url.match(/^https?:\/\/([^\/]+)/);
+    var host = hostMatch ? hostMatch[1] : "";
+
+    // 提取商品ID：响应体、请求体、URL（含 URL 编码的 data 参数）
+    var decodedUrl = url;
+    try { decodedUrl = decodeURIComponent(url); } catch (e) {}
+    var decodedReq = reqBody;
+    try { decodedReq = decodeURIComponent(reqBody); } catch (e) {}
+    var haystacks = [body, decodedReq, decodedUrl];
+    var fields = ["itemId", "item_id", "itemNumId", "numIid", "itemid"];
     var itemId = null;
-    var m = body.match(/"itemId"\s*:\s*"?(\d{6,})"?/) ||
-            body.match(/"item_id"\s*:\s*"?(\d{6,})"?/) ||
-            body.match(/"numIid"\s*:\s*"?(\d{6,})"?/) ||
-            url.match(/[?&](?:id|itemId|item_id)=(\d{6,})/);
-    if (m) itemId = m[1];
+    for (var i = 0; i < haystacks.length && !itemId; i++) {
+      for (var j = 0; j < fields.length && !itemId; j++) {
+        var re = new RegExp('"' + fields[j] + '"\\s*:\\s*"?(\\d{6,})"?');
+        var mm = haystacks[i].match(re);
+        if (mm) itemId = mm[1];
+      }
+    }
+    if (!itemId) {
+      var um = decodedUrl.match(/[?&](?:id|itemId|item_id)=(\d{6,})/);
+      if (um) itemId = um[1];
+    }
+
+    // 诊断弹窗：触发即弹，带接口名和提取结果
+    notify("比价诊断", "脚本已触发",
+      host + "\n" + apiName + "\n" +
+      (itemId ? "商品ID：" + itemId + "，正在查历史价…" : "没提取到商品ID"));
 
     if (!itemId) { finish(); return; }
-
-    // 同一商品 10 分钟内只弹一次（有持久存储时）
-    try {
-      if (typeof $persistentStore !== "undefined") {
-        var key = "tb_price_" + itemId;
-        var last = parseInt($persistentStore.read(key) || "0", 10);
-        if (Date.now() - last < 10 * 60 * 1000) { finish(); return; }
-        $persistentStore.write(String(Date.now()), key);
-      }
-    } catch (e) {}
 
     var shareUrl = "https://item.taobao.com/item.htm?id=" + itemId;
     var options = {
@@ -62,7 +77,6 @@
               lines.push(it.Name + " " + it.Price + " " + (it.Date || ""));
             });
           }
-          // 近30/90天最低（从走势数据算）
           var trend = parseTrend(obj.single.jiagequshiyh);
           if (trend.length) {
             var cur = trend[trend.length - 1].price;
@@ -85,6 +99,7 @@
       finish();
     });
   } catch (e) {
+    notify("比价诊断", "脚本出错", String(e && e.message || e));
     finish();
   }
 

@@ -1,8 +1,23 @@
-// 抖音无水印下载解锁 v3: feed/search/detail 等下发 aweme 数据的接口
+// 抖音无水印下载解锁 v4 诊断版: feed/search/detail 等下发 aweme 数据的接口
 // 轻量: 先字符串快检, 无相关字段直接放行; 异常一律放行, 只改下载相关字段
 (function () {
   var done = false;
   function finish(arg) { if (!done) { done = true; $done(arg || {}); } }
+  var DIAG = true; // 诊断弹窗, 确认通了改 false
+  function diag(msg) {
+    if (!DIAG) return;
+    try {
+      var url = ($request && $request.url) || "";
+      var m = url.match(/^https?:\/\/([^\/]+)(\/[^?]*)/);
+      var where = m ? (m[1] + m[2]) : url.slice(0, 80);
+      // 同一接口 5 分钟内只弹一次, 避免信息流刷屏
+      var key = "dy_diag_" + where, now = Date.now(), last = 0;
+      try { last = Number($persistentStore.read(key) || 0); } catch (e) {}
+      if (now - last < 300000) return;
+      try { $persistentStore.write(String(now), key); } catch (e) {}
+      $notification.post("抖音下载诊断", where, msg);
+    } catch (e) {}
+  }
   try {
     var body = $response && $response.body;
     if (!body || typeof body !== "string" || body.length > 8000000) return finish({});
@@ -10,7 +25,7 @@
         body.indexOf("download") === -1 &&
         body.indexOf("forbid_save") === -1 &&
         body.indexOf("watermark") === -1 &&
-        body.indexOf("can_share") === -1) return finish({});
+        body.indexOf("can_share") === -1) { diag("已触发, 但响应里没有下载/水印字段, 未改动"); return finish({}); }
     var head = body.replace(/^\s+/, "").charAt(0);
     if (head !== "{" && head !== "[") return finish({});
     var obj = JSON.parse(body);
@@ -60,8 +75,10 @@
       }
     }
     walk(obj, 0);
+    diag(changed ? "已触发并改动下载/水印字段" : "已触发, 有相关字段但无需改动");
     finish(changed ? { body: JSON.stringify(obj) } : {});
   } catch (e) {
+    diag("已触发, 脚本异常放行: " + (e && e.message));
     finish({});
   }
 })();

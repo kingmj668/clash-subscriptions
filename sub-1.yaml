@@ -1,55 +1,54 @@
-# 台湾节点：12 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-15 10:05（北京时间）
+# 台湾节点：11 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-16 09:52（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[freeSub] A🟢🇹🇼res[🤖🔮🎵🎮]_dokng.com_ecf87490 | 752ms'
-  password: x
-  port: 7167
-  server: by-us-fmt-5-edge-3.bringyour.com
-  tls: true
-  type: http
-  username: 06H4KP6CJSA442OPFG9VKANMIK7FP6SPBOQN0NGKO1NDNVE6L8EL9QSETC
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_f2c118ea | 902ms'
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1970ms'
   password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  sni: tw4-cdn-route.couldflare-cdn.com
   tls: true
   type: http
-  udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-  x-toolall-mihomo: true
-- name: 🇹🇼 中国台湾 | HYSTERIA2 | 001
-  type: hysteria2
-  server: 103.115.109.49
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https
-  skip-cert-verify: true
 - type: anytls
   name: 🇹🇼 中国台湾 | ANYTLS | 001
-  server: a54ge.df6h451rh.xin
+  server: rtifgjdr.df6h451rh.xin
   port: 443
-  password: 0324fbc29561
+  password: 2902c46c8493
   tls: true
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
+- type: anytls
+  name: 🇹🇼 中国台湾 | ANYTLS | 002
+  server: vv.woyaosongwaimai.top
+  port: 55005
+  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
+  tls: true
+  servername: tw2.jueduibupao.top
+  sni: tw2.jueduibupao.top
+  skip-cert-verify: true
+- type: anytls
+  name: 🇹🇼 中国台湾 | ANYTLS | 003
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
   client-fingerprint: chrome
 - client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN #3'
+  name: 🇹🇼[www.v2nodes.com] vless-TW-3...
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 140.115.53.51
   servername: senflarelink-node-p46avr.pages.dev
   tls: true
   type: vless
-  udp: true
   uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   ws-opts:
     headers:
@@ -62,19 +61,19 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- client-fingerprint: chrome
+  name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 - name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
@@ -88,43 +87,20 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 118.166.9.114
-  servername: senflarelink-node-572hnr.pages.dev
-  tls: true
-  type: vless
+- name: 🇹🇼 🇨🇳 台湾 | TWN 3
+  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
+  port: 26558
+  server: see.dongliyun.click
+  skip-cert-verify: true
+  type: anytls
   udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-572hnr.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN #2'
-  network: ws
-  packet-encoding: xudp
-  port: 8444
-  server: 35.221.213.37
-  servername: senflarelink-node-8efn5y.pages.dev
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  server: 136.176.200.6
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  type: vless
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-8efn5y.pages.dev
-    path: /
-- type: trojan
-  name: 🇹🇼_台湾 (4)
-  server: a04.taipeicitygovernment.com.ua
-  port: 3462
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  udp: true
-  tls: true
-  servername: 45.32.28.232
-  sni: 45.32.28.232
-  skip-cert-verify: false
+  skip-cert-verify: true
+  servername: xmfhlpy.com

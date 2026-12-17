@@ -1,39 +1,14 @@
-#!name=淘宝比价·诊断版 diag-20261218-2
-#!desc=诊断版 diag-20261218-2：打开淘宝商品页先弹诊断通知（命中接口+商品ID），再查慢慢买历史价（匿名数据源未验证，失败会在通知里说明）。降级基座照杏九淘宝模块：QUIC阻断+amdc拦截+Header改写+MITM *.taobao.com/*.tmall.com，商品相关mtop接口全覆盖（detail/item/product/sku等，gw+h5路径，含http-request诊断）；不含其去广告脚本。需开HTTPS解密；测试时先关杏九去广告，避免同接口冲突。两轮不触发就停。
-
-[Rule]
-AND,((DOMAIN,guide-acs.m.taobao.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-AND,((DOMAIN,guide-acs.m.taobao.com),(PROTOCOL,QUIC)),REJECT
-AND,((DOMAIN,trade-acs.m.taobao.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-AND,((DOMAIN,trade-acs.m.taobao.com),(PROTOCOL,QUIC)),REJECT
-AND,((DOMAIN,acs.m.taobao.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-AND,((DOMAIN,acs.m.taobao.com),(PROTOCOL,QUIC)),REJECT
-AND,((DOMAIN,h5api.m.taobao.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-AND,((DOMAIN,h5api.m.taobao.com),(PROTOCOL,QUIC)),REJECT
-AND,((DOMAIN,api.m.taobao.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),REJECT
-AND,((DOMAIN,api.m.taobao.com),(PROTOCOL,QUIC)),REJECT
-DOMAIN,atoken.m.taobao.com,DIRECT
-DOMAIN,ossgw.alicdn.com,DIRECT
-DOMAIN,hudong.alicdn.com,DIRECT
-
-[URL Rewrite]
-^https?:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=21380790 - reject
+#!name=淘宝比价·诊断版 diag-20261218-3
+#!desc=诊断版 diag-20261218-3：按 yichahucha Lite 写法——改 amdc/mobileDispatch 明文响应清空 trade-acs 的IP逼走域名，拦截 mtop.taobao.detail.getdetail 提取商品ID查慢慢买历史价（匿名数据源未验证，失败会在通知里说明）。amdc/getdetail 任一触发都弹诊断通知。需开HTTPS解密（MITM仅 trade-acs.m.taobao.com）；测试时先关杏九去广告，避免冲突。
 
 [Header Rewrite]
-http-request ^https?:\/\/(?:acs|guide-acs|trade-acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/ header-replace Accept-Encoding gzip
-http-request ^https?:\/\/(?:acs|guide-acs|trade-acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/ header-del available-dictionary
-http-request ^https?:\/\/(?:acs|guide-acs|trade-acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/ header-del Available-Dictionary
-http-request ^https?:\/\/(?:acs|guide-acs|trade-acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/ header-del x-zstd
-http-request ^https?:\/\/(?:acs|guide-acs|trade-acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/ header-del X-Zstd
-http-request ^https?:\/\/(?:acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) header-replace Accept-Encoding gzip
-http-request ^https?:\/\/(?:acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) header-del available-dictionary
-http-request ^https?:\/\/(?:acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) header-del Available-Dictionary
-http-request ^https?:\/\/(?:acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) header-del x-zstd
-http-request ^https?:\/\/(?:acs|h5api|api)\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) header-del X-Zstd
+http-request ^https?://trade-acs\.m\.taobao\.com/gw/ header-replace Accept-Encoding gzip
+http-request ^https?://trade-acs\.m\.taobao\.com/gw/ header-del x-zstd
+http-request ^https?://trade-acs\.m\.taobao\.com/gw/ header-del X-Zstd
 
 [Script]
-Taobao Price Diag Req = type=http-request, pattern=^https?:\/\/(?:[^\/]+\.)?(?:taobao|tmall)\.com\/(?:gw|h5)\/mtop\.(?:taobao|tmall)\.[^\/]*(?:detail|item|product|sku|newbuy)[^\/]*\/, requires-body=1, timeout=10, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/taobao-price.js
-Taobao Price Diag = type=http-response, pattern=^https?:\/\/(?:[^\/]+\.)?(?:taobao|tmall)\.com\/(?:gw|h5)\/mtop\.(?:taobao|tmall)\.[^\/]*(?:detail|item|product|sku|newbuy)[^\/]*\/, requires-body=1, binary-body-mode=0, timeout=15, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/taobao-price.js
+Taobao Price Diag A = type=http-response, pattern=^http://.+/amdc/mobileDispatch, requires-body=1, timeout=10, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/taobao-price.js
+Taobao Price Diag = type=http-response, pattern=^https?://trade-acs\.m\.taobao\.com/gw/mtop\.taobao\.detail\.getdetail, requires-body=1, binary-body-mode=0, timeout=15, script-path=https://raw.githubusercontent.com/kingmj668/clash-subscriptions/main/taobao-price.js
 
 [MITM]
-hostname = %APPEND% *.taobao.com, *.tmall.com
+hostname = %APPEND% trade-acs.m.taobao.com

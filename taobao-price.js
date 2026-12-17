@@ -1,4 +1,4 @@
-// 淘宝比价（历史价格）- Surge/Clash 模块脚本（诊断版 diag-20261218-1）
+// 淘宝比价（历史价格）- Surge/Clash 模块脚本（诊断版 diag-20261218-2）
 // 拦截淘宝商品详情接口，提取商品ID，查询慢慢买历史价格，弹窗显示。
 // 诊断版：只要被触发就先弹诊断通知，不静默退出；确认能触发后去掉诊断。
 // 数据源：慢慢买 apapia-history（匿名接口，可能因IP/频控要求登录，失败会弹窗说明）
@@ -42,10 +42,11 @@
     }
 
     // 诊断弹窗：触发即弹，带接口名和提取结果
-    notify("比价诊断 diag-20261218-1", "脚本已触发",
+    notify("比价诊断 diag-20261218-2", ($response ? "响应已触发" : "请求已触发"),
       host + "\n" + apiName + "\n" +
       (itemId ? "商品ID：" + itemId + "，正在查历史价…" : "没提取到商品ID"));
 
+    if (!$response) { finish(); return; } // http-request 诊断：只证明拦截到，不查价
     if (!itemId) { finish(); return; }
 
     var shareUrl = "https://item.taobao.com/item.htm?id=" + itemId;
@@ -99,7 +100,7 @@
       finish();
     });
   } catch (e) {
-    notify("比价诊断 diag-20261218-1", "脚本出错", String(e && e.message || e));
+    notify("比价诊断 diag-20261218-2", "脚本出错", String(e && e.message || e));
     finish();
   }
 

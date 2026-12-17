@@ -1,21 +1,56 @@
-# 韩国节点：8 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-16 09:52（北京时间）
+# 韩国节点：11 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-17 11:55（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[ermaozi] 🇰🇷[www.v2nodes.com] vless-KR-1... #1 | 917ms'
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
+- name: '[940.5ms +/-10ms] 🇰🇷 韩国 | KOR 3'
+  server: h1.woyaosongwaimai.top
+  port: 55014
+  type: anytls
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  sni: atlkr1.jueduibupao.top
+  skip-cert-verify: true
+- name: '[roosterkid] 🇰🇷[openproxylist.com] vless-KR | 991ms'
   type: vless
+  server: 152.69.226.63
+  port: 25555
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  encryption: none
+  network: ws
   ws-opts:
     path: /
+    headers: {}
+- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1904ms'
+  port: 1080
+  server: 183.106.215.208
+  type: socks5
+- name: '[freeSub] D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48 | 2611ms'
+  password: ''
+  port: 1090
+  server: 121.169.46.116
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: T2clM0QlM0Q6
+  x-toolall-mihomo: true
+- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
 - type: vless
-  name: '[free18] 韩国 | 1163ms'
+  name: 🇰🇷_韩国
   server: 107.149.126.53
   port: 443
   uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
@@ -29,43 +64,52 @@ proxies:
   reality-opts:
     public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
     short-id: bd4d01addd9e9d51
-- name: '[freeSub] D🔴🇰🇷hos_dokng.com_e6634bb5 | 1655ms'
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- name: 🇰🇷 韩国 | TROJAN | 001
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27190
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+- type: trojan
+  name: 🇰🇷_韩国 (2)
+  server: 02a.seoulcitygovernment.com.ua
+  port: 2050
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷 韩国 | KOR 2
-  port: 1270
-  server: 141.164.34.105
-  servername: xmfhlpy.com
-  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇰🇷 韩国 | KOR #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 141.164.34.105
-  type: ss
-- name: 🇰🇷KR-13.125.124.161-4791 | 0.0MB
-  server: 13.125.124.161
+  servername: 45.32.28.232
+  sni: 45.32.28.232
+  skip-cert-verify: false
+- type: trojan
+  name: 🇰🇷_韩国 (3)
+  server: 01a.seoulcityhall.com.ua
+  port: 2051
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  tls: true
+  servername: 45.32.28.232
+  sni: 45.32.28.232
+  skip-cert-verify: false
+- type: vless
+  name: 🇰🇷_韩国 (4)
+  server: 107.149.126.54
   port: 443
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.17173.com
+  sni: www.17173.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+- name: 🇰🇷KR-132.145.80.230-1131 | 3.525MB
+  server: 132.145.80.230
+  port: 80
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kr02.a0a.xyz

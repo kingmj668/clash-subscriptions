@@ -1,11 +1,42 @@
-# 台湾节点：11 个（10 个源整合、跨源去重后按地区分类）
-# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-16 09:52（北京时间）
+# 台湾节点：12 个（10 个源整合、跨源去重后按地区分类）
+# 纯节点配置，无分组无规则无 geodata（使用客户端本地默认分组与规则）；更新时间 2026-12-17 11:55（北京时间）
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 1970ms'
+- type: ss
+  name: '[free18] 🇹🇼_台湾 | 394ms'
+  server: 136.176.200.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: '[ermaozi] 🇹🇼 🇨🇳 台湾 | TWN | 521ms'
+  server: 136.176.200.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '[ermaozi] 🇹🇼 台湾4|@ripaojiedian | 527ms'
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[freeSub] A🟢🇹🇼res[🤖💬🧩📺]_dokng.com_ff0e3597 | 894ms'
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
@@ -24,15 +55,6 @@ proxies:
   skip-cert-verify: true
 - type: anytls
   name: 🇹🇼 中国台湾 | ANYTLS | 002
-  server: vv.woyaosongwaimai.top
-  port: 55005
-  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
-  tls: true
-  servername: tw2.jueduibupao.top
-  sni: tw2.jueduibupao.top
-  skip-cert-verify: true
-- type: anytls
-  name: 🇹🇼 中国台湾 | ANYTLS | 003
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   password: 0324fbc29561
@@ -54,15 +76,8 @@ proxies:
     headers:
       Host: senflarelink-node-p46avr.pages.dev
     path: /
-- name: 🇹🇼[www.v2nodes.com] trojan-TW-...
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27150
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -87,20 +102,25 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
-  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
-  port: 26558
-  server: see.dongliyun.click
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
-  server: 136.176.200.6
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  client-fingerprint: chrome
+  name: 🇹🇼 台湾4|@ripaojiedian
+  port: 1270
+  server: 136.176.200.8
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- type: trojan
+  name: 🇹🇼_台湾 (3)
+  server: a04.taipeicitygovernment.com.ua
+  port: 3462
+  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
+  udp: true
+  tls: true
+  servername: 45.32.28.232
+  sni: 45.32.28.232
+  skip-cert-verify: false

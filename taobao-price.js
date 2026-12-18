@@ -1,6 +1,7 @@
-// 淘宝去广告+比价 diag-20261218-5
+// 淘宝去广告+比价 diag-20261218-6
 // 一个脚本干两件事：杏九去广告原逻辑（xingjiu29/Taobao 的 Taobao.js，原样保留，仅把其 $done 改为捕获）
 // + 商品详情接口触发时弹诊断通知并查慢慢买历史价。
+// diag-6 新增：拦截 manmanbuy.com 请求/响应自动抓登录 cookie 存 $persistentStore，查价时带上（慢慢买匿名访问频繁需登录）。
 // 原因：diag-4 把比价作为同 pattern 的第二个脚本挂载，去广告有效但比价不弹，疑似 Clash 同 pattern 只跑一个脚本。
 // 结束时机：去广告结果先捕获存下；详情页等比价查询回来（或超时）再统一 $done，避免脚本提前结束杀掉查询。
 (function () {
@@ -13,6 +14,63 @@
   }
   function __captureDone(r) { __captured = r || {}; __capturedSet = true; __tryFinish(); }
   function __notify(t, s, m) { try { $notification.post(t, s, m); } catch (e) {} }
+  // ---- 慢慢买 cookie 自动抓取（manmanbuy.com 请求/响应）----
+  var __MMB_KEY = "mmb_cookie";
+  function __cookieMap(str) {
+    var map = {}, order = [];
+    String(str || "").split(";").forEach(function (part) {
+      var i = part.indexOf("=");
+      if (i <= 0) return;
+      var k = part.slice(0, i).trim(), v = part.slice(i + 1).trim();
+      if (!k) return;
+      if (!(k in map)) order.push(k);
+      map[k] = v;
+    });
+    return { map: map, order: order };
+  }
+  function __cookieStr(c) { return c.order.map(function (k) { return k + "=" + c.map[k]; }).join("; "); }
+  function __mmbStored() { try { return $persistentStore.read(__MMB_KEY) || ""; } catch (e) { return ""; } }
+  function __mmbMerge(pairs) {
+    // pairs: "k=v; k2=v2" 形式，合并进已存 cookie，有变化才写入并通知
+    try {
+      var cur = __cookieMap(__mmbStored());
+      var add = __cookieMap(pairs);
+      var changed = false;
+      add.order.forEach(function (k) {
+        if (add.map[k] && cur.map[k] !== add.map[k]) {
+          if (!(k in cur.map)) cur.order.push(k);
+          cur.map[k] = add.map[k];
+          changed = true;
+        }
+      });
+      if (!changed) return false;
+      var out = __cookieStr(cur);
+      $persistentStore.write(out, __MMB_KEY);
+      var loginish = /(user|login|token|auth|member|uid|passport|session|account)/i.test(out);
+      __notify("慢慢买 cookie 已抓到", loginish ? "含登录字段，可回淘宝试比价" : "已保存，若仍提示需登录请确认已登录",
+        "cookie 长度 " + out.length + "，字段 " + cur.order.length + " 个");
+      return true;
+    } catch (e) { return false; }
+  }
+  try {
+    var __host = "";
+    try { __host = new URL(($request && $request.url) || "").hostname.toLowerCase(); } catch (e) {}
+    if (__host === "manmanbuy.com" || __host.endsWith(".manmanbuy.com")) {
+      var __rh = ($request && $request.headers) || {};
+      var __ck = __rh.Cookie || __rh.cookie || "";
+      if (__ck) __mmbMerge(__ck);
+      if (typeof $response !== "undefined" && $response && $response.headers) {
+        var __sc = $response.headers["Set-Cookie"] || $response.headers["set-cookie"] || "";
+        if (__sc) {
+          // Set-Cookie 可能是多条拼接，只取每条第一个 k=v
+          var __pairs = String(__sc).split(/,(?=\s*[^;,=]+=[^;,]*)/).map(function (x) { return x.split(";")[0].trim(); }).join("; ");
+          __mmbMerge(__pairs);
+        }
+      }
+      __realDone({});
+      return;
+    }
+  } catch (e) {}
   function __parseTrend(s) {
     if (!s) return [];
     var out = [], re = /\[(\d+),([\d.]+),"([^"]*)"/g, mm;
@@ -34,8 +92,10 @@
         var __m2 = __dec.match(/"itemId"\s*:\s*"?(\d{6,})"?/) || __dec.match(/[?&](?:id|itemId)=(\d{6,})/);
         if (__m2) __itemId = __m2[1];
       }
-      __notify("比价诊断 diag-20261218-5", "detail.data.get 已触发（合并脚本）",
-        __itemId ? "商品ID：" + __itemId + "，正在查历史价…" : "没提取到商品ID");
+      var __mmbCk = __mmbStored();
+      __notify("比价诊断 diag-20261218-6", "detail.data.get 已触发（合并脚本）",
+        (__itemId ? "商品ID：" + __itemId + "，正在查历史价…" : "没提取到商品ID") +
+        "\n慢慢买 cookie：" + (__mmbCk ? "已抓到（长度 " + __mmbCk.length + "）" : "未抓到，先用 Safari 打开慢慢买登录"));
       if (__itemId) {
         __pricePending = true;
         // 兜底：查询迟迟不回也别拖住商品页
@@ -43,7 +103,8 @@
         $httpClient.post({
           url: "https://apapia-history.manmanbuy.com/ChromeWidgetServices/WidgetServices.ashx",
           headers: { "Content-Type": "application/x-www-form-urlencoded;charset=utf-8",
-            "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 - mmbWebBrowse - ios" },
+            "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 - mmbWebBrowse - ios",
+            "Cookie": __mmbCk, "Referer": "https://www.manmanbuy.com/" },
           body: "methodName=getHistoryTrend&p_url=" + encodeURIComponent("https://item.taobao.com/item.htm?id=" + __itemId),
           timeout: 8
         }, function (error, response, data) {
@@ -77,7 +138,7 @@
     }
   } catch (e) {
     __pricePending = false;
-    __notify("比价诊断 diag-20261218-5", "比价钩子出错（不影响去广告）", String((e && e.message) || e));
+    __notify("比价诊断 diag-20261218-6", "比价钩子出错（不影响去广告）", String((e && e.message) || e));
   }
   // ---- 杏九去广告原逻辑（xingjiu29/Taobao Taobao.js，仅 $done 改为 __captureDone）----
   try {
